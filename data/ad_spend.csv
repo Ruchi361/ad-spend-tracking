@@ -1,0 +1,2161 @@
+date,channel,product,spend,clicks,ad_sales,in_stock
+2025-04-01,Marketplace A,Rolled Oats,2627,360,10270,1
+2025-04-02,Marketplace A,Rolled Oats,3130,429,13268,1
+2025-04-03,Marketplace A,Rolled Oats,2662,365,10068,1
+2025-04-04,Marketplace A,Rolled Oats,3218,441,11135,1
+2025-04-05,Marketplace A,Rolled Oats,3162,433,14326,1
+2025-04-06,Marketplace A,Rolled Oats,3203,439,12651,1
+2025-04-07,Marketplace A,Rolled Oats,3203,439,13173,1
+2025-04-08,Marketplace A,Rolled Oats,3106,426,12441,1
+2025-04-09,Marketplace A,Rolled Oats,2953,405,11459,1
+2025-04-10,Marketplace A,Rolled Oats,2995,411,13024,1
+2025-04-11,Marketplace A,Rolled Oats,3327,456,12924,1
+2025-04-12,Marketplace A,Rolled Oats,2945,404,12113,1
+2025-04-13,Marketplace A,Rolled Oats,3009,413,10560,1
+2025-04-14,Marketplace A,Rolled Oats,2919,400,10009,1
+2025-04-15,Marketplace A,Rolled Oats,2956,405,11654,1
+2025-04-16,Marketplace A,Rolled Oats,4962,680,20315,1
+2025-04-17,Marketplace A,Rolled Oats,5132,704,17579,1
+2025-04-18,Marketplace A,Rolled Oats,4965,681,20360,1
+2025-04-19,Marketplace A,Rolled Oats,2986,409,12803,1
+2025-04-20,Marketplace A,Rolled Oats,2938,403,12598,1
+2025-04-21,Marketplace A,Rolled Oats,3068,421,11848,1
+2025-04-22,Marketplace A,Rolled Oats,2805,384,11480,1
+2025-04-23,Marketplace A,Rolled Oats,3061,420,14803,1
+2025-04-24,Marketplace A,Rolled Oats,3291,451,15099,1
+2025-04-25,Marketplace A,Rolled Oats,2911,399,11192,1
+2025-04-26,Marketplace A,Rolled Oats,3043,417,11895,1
+2025-04-27,Marketplace A,Rolled Oats,3567,489,16587,1
+2025-04-28,Marketplace A,Rolled Oats,2869,393,11164,1
+2025-04-29,Marketplace A,Rolled Oats,2754,378,12337,1
+2025-04-30,Marketplace A,Rolled Oats,2973,408,11085,1
+2025-05-01,Marketplace A,Rolled Oats,3382,464,14743,1
+2025-05-02,Marketplace A,Rolled Oats,3424,469,16186,1
+2025-05-03,Marketplace A,Rolled Oats,2829,388,12571,1
+2025-05-04,Marketplace A,Rolled Oats,3156,433,13258,1
+2025-05-05,Marketplace A,Rolled Oats,3052,418,12694,1
+2025-05-06,Marketplace A,Rolled Oats,2943,403,11971,1
+2025-05-07,Marketplace A,Rolled Oats,2695,369,11029,1
+2025-05-08,Marketplace A,Rolled Oats,3239,444,14850,1
+2025-05-09,Marketplace A,Rolled Oats,2894,397,13238,1
+2025-05-10,Marketplace A,Rolled Oats,3106,426,13259,1
+2025-05-11,Marketplace A,Rolled Oats,3066,420,10993,1
+2025-05-12,Marketplace A,Rolled Oats,3394,465,13195,1
+2025-05-13,Marketplace A,Rolled Oats,3266,448,13797,1
+2025-05-14,Marketplace A,Rolled Oats,2840,389,11707,1
+2025-05-15,Marketplace A,Rolled Oats,3003,412,10651,1
+2025-05-16,Marketplace A,Rolled Oats,3241,444,14176,1
+2025-05-17,Marketplace A,Rolled Oats,2807,385,14506,1
+2025-05-18,Marketplace A,Rolled Oats,2979,408,10722,1
+2025-05-19,Marketplace A,Rolled Oats,3093,424,12767,1
+2025-05-20,Marketplace A,Rolled Oats,2755,378,13132,1
+2025-05-21,Marketplace A,Rolled Oats,2825,387,11104,1
+2025-05-22,Marketplace A,Rolled Oats,2739,375,10777,1
+2025-05-23,Marketplace A,Rolled Oats,3104,425,12946,1
+2025-05-24,Marketplace A,Rolled Oats,2948,404,12779,1
+2025-05-25,Marketplace A,Rolled Oats,3221,442,12669,1
+2025-05-26,Marketplace A,Rolled Oats,3072,421,13835,1
+2025-05-27,Marketplace A,Rolled Oats,3156,433,10479,1
+2025-05-28,Marketplace A,Rolled Oats,3036,416,13268,1
+2025-05-29,Marketplace A,Rolled Oats,3189,437,13562,1
+2025-05-30,Marketplace A,Rolled Oats,3032,416,12240,1
+2025-05-31,Marketplace A,Rolled Oats,5458,749,18351,1
+2025-06-01,Marketplace A,Rolled Oats,6212,852,18683,1
+2025-06-02,Marketplace A,Rolled Oats,6141,842,20968,1
+2025-06-03,Marketplace A,Rolled Oats,3466,475,13561,1
+2025-06-04,Marketplace A,Rolled Oats,3025,415,12357,1
+2025-06-05,Marketplace A,Rolled Oats,2945,404,10403,1
+2025-06-06,Marketplace A,Rolled Oats,2786,382,10143,1
+2025-06-07,Marketplace A,Rolled Oats,2345,321,9385,1
+2025-06-08,Marketplace A,Rolled Oats,2812,385,9738,1
+2025-06-09,Marketplace A,Rolled Oats,3140,430,11789,1
+2025-06-10,Marketplace A,Rolled Oats,2889,396,10279,1
+2025-06-11,Marketplace A,Rolled Oats,2576,353,10045,1
+2025-06-12,Marketplace A,Rolled Oats,3163,434,13124,1
+2025-06-13,Marketplace A,Rolled Oats,2943,403,13210,1
+2025-06-14,Marketplace A,Rolled Oats,2985,409,9868,1
+2025-06-15,Marketplace A,Rolled Oats,2972,407,11947,1
+2025-06-16,Marketplace A,Rolled Oats,3027,415,13489,1
+2025-06-17,Marketplace A,Rolled Oats,3138,430,14648,1
+2025-06-18,Marketplace A,Rolled Oats,2734,375,12789,1
+2025-06-19,Marketplace A,Rolled Oats,3010,413,10574,1
+2025-06-20,Marketplace A,Rolled Oats,2958,405,11511,1
+2025-06-21,Marketplace A,Rolled Oats,3259,447,14123,1
+2025-06-22,Marketplace A,Rolled Oats,2862,392,12839,1
+2025-06-23,Marketplace A,Rolled Oats,3351,459,14132,1
+2025-06-24,Marketplace A,Rolled Oats,3163,434,13316,1
+2025-06-25,Marketplace A,Rolled Oats,3349,459,14066,1
+2025-06-26,Marketplace A,Rolled Oats,2922,401,11066,1
+2025-06-27,Marketplace A,Rolled Oats,3199,438,13332,1
+2025-06-28,Marketplace A,Rolled Oats,3118,427,13826,1
+2025-06-29,Marketplace A,Rolled Oats,2777,381,11004,1
+2025-04-01,Marketplace A,Peanut Butter,2122,214,10912,1
+2025-04-02,Marketplace A,Peanut Butter,2026,204,11232,1
+2025-04-03,Marketplace A,Peanut Butter,2092,211,13127,1
+2025-04-04,Marketplace A,Peanut Butter,1942,196,11580,1
+2025-04-05,Marketplace A,Peanut Butter,1789,180,8546,1
+2025-04-06,Marketplace A,Peanut Butter,1866,188,8996,1
+2025-04-07,Marketplace A,Peanut Butter,2101,212,12497,1
+2025-04-08,Marketplace A,Peanut Butter,1713,173,9606,1
+2025-04-09,Marketplace A,Peanut Butter,1815,183,9031,1
+2025-04-10,Marketplace A,Peanut Butter,1727,174,10145,1
+2025-04-11,Marketplace A,Peanut Butter,4805,485,19550,1
+2025-04-12,Marketplace A,Peanut Butter,4838,489,18629,1
+2025-04-13,Marketplace A,Peanut Butter,8514,860,23562,1
+2025-04-14,Marketplace A,Peanut Butter,3034,306,16188,1
+2025-04-15,Marketplace A,Peanut Butter,3520,355,14488,1
+2025-04-16,Marketplace A,Peanut Butter,2000,202,10346,1
+2025-04-17,Marketplace A,Peanut Butter,1871,189,9336,1
+2025-04-18,Marketplace A,Peanut Butter,1811,183,11855,1
+2025-04-19,Marketplace A,Peanut Butter,1752,177,11695,1
+2025-04-20,Marketplace A,Peanut Butter,1940,196,10625,1
+2025-04-21,Marketplace A,Peanut Butter,2155,217,12558,1
+2025-04-22,Marketplace A,Peanut Butter,1907,192,10968,1
+2025-04-23,Marketplace A,Peanut Butter,1807,182,10875,1
+2025-04-24,Marketplace A,Peanut Butter,1919,193,11823,1
+2025-04-25,Marketplace A,Peanut Butter,1866,188,10970,1
+2025-04-26,Marketplace A,Peanut Butter,1821,184,9929,1
+2025-04-27,Marketplace A,Peanut Butter,1707,172,8903,1
+2025-04-28,Marketplace A,Peanut Butter,1919,194,9480,1
+2025-04-29,Marketplace A,Peanut Butter,2097,212,8512,1
+2025-04-30,Marketplace A,Peanut Butter,2068,209,11268,1
+2025-05-01,Marketplace A,Peanut Butter,2040,206,10284,1
+2025-05-02,Marketplace A,Peanut Butter,1950,197,10764,1
+2025-05-03,Marketplace A,Peanut Butter,1981,200,10784,1
+2025-05-04,Marketplace A,Peanut Butter,2043,206,10082,1
+2025-05-05,Marketplace A,Peanut Butter,1920,194,10033,1
+2025-05-06,Marketplace A,Peanut Butter,1959,198,11226,1
+2025-05-07,Marketplace A,Peanut Butter,1880,190,10521,1
+2025-05-08,Marketplace A,Peanut Butter,2057,207,10318,1
+2025-05-09,Marketplace A,Peanut Butter,1819,183,9253,1
+2025-05-10,Marketplace A,Peanut Butter,2005,202,11664,1
+2025-05-11,Marketplace A,Peanut Butter,2025,204,11409,1
+2025-05-12,Marketplace A,Peanut Butter,2023,204,11476,1
+2025-05-13,Marketplace A,Peanut Butter,2009,203,10871,1
+2025-05-14,Marketplace A,Peanut Butter,1873,189,11070,1
+2025-05-15,Marketplace A,Peanut Butter,1861,188,10338,1
+2025-05-16,Marketplace A,Peanut Butter,1879,189,12957,1
+2025-05-17,Marketplace A,Peanut Butter,1883,190,9872,1
+2025-05-18,Marketplace A,Peanut Butter,1797,181,9188,1
+2025-05-19,Marketplace A,Peanut Butter,1875,189,12024,1
+2025-05-20,Marketplace A,Peanut Butter,1853,187,10121,1
+2025-05-21,Marketplace A,Peanut Butter,1817,183,9216,1
+2025-05-22,Marketplace A,Peanut Butter,1969,199,11301,1
+2025-05-23,Marketplace A,Peanut Butter,1839,185,7771,1
+2025-05-24,Marketplace A,Peanut Butter,1956,197,11239,1
+2025-05-25,Marketplace A,Peanut Butter,2097,211,11558,1
+2025-05-26,Marketplace A,Peanut Butter,2122,214,11985,1
+2025-05-27,Marketplace A,Peanut Butter,1929,195,0,0
+2025-05-28,Marketplace A,Peanut Butter,2045,206,0,0
+2025-05-29,Marketplace A,Peanut Butter,1956,197,0,0
+2025-05-30,Marketplace A,Peanut Butter,2204,222,0,0
+2025-05-31,Marketplace A,Peanut Butter,2118,214,0,0
+2025-06-01,Marketplace A,Peanut Butter,2057,207,0,0
+2025-06-02,Marketplace A,Peanut Butter,1909,193,0,0
+2025-06-03,Marketplace A,Peanut Butter,1899,191,0,0
+2025-06-04,Marketplace A,Peanut Butter,1991,201,0,0
+2025-06-05,Marketplace A,Peanut Butter,1924,194,10888,1
+2025-06-06,Marketplace A,Peanut Butter,1899,191,10563,1
+2025-06-07,Marketplace A,Peanut Butter,2008,202,11859,1
+2025-06-08,Marketplace A,Peanut Butter,1783,180,9150,1
+2025-06-09,Marketplace A,Peanut Butter,1696,171,9216,1
+2025-06-10,Marketplace A,Peanut Butter,1810,182,9261,1
+2025-06-11,Marketplace A,Peanut Butter,1793,181,10107,1
+2025-06-12,Marketplace A,Peanut Butter,1918,193,11362,1
+2025-06-13,Marketplace A,Peanut Butter,1826,184,11107,1
+2025-06-14,Marketplace A,Peanut Butter,1904,192,11060,1
+2025-06-15,Marketplace A,Peanut Butter,1692,171,8559,1
+2025-06-16,Marketplace A,Peanut Butter,2098,212,11764,1
+2025-06-17,Marketplace A,Peanut Butter,1973,199,9711,1
+2025-06-18,Marketplace A,Peanut Butter,1827,184,8103,1
+2025-06-19,Marketplace A,Peanut Butter,1964,198,10969,1
+2025-06-20,Marketplace A,Peanut Butter,2070,209,11458,1
+2025-06-21,Marketplace A,Peanut Butter,2025,204,11941,1
+2025-06-22,Marketplace A,Peanut Butter,1916,193,11388,1
+2025-06-23,Marketplace A,Peanut Butter,1998,201,9613,1
+2025-06-24,Marketplace A,Peanut Butter,2030,205,10126,1
+2025-06-25,Marketplace A,Peanut Butter,1786,180,9797,1
+2025-06-26,Marketplace A,Peanut Butter,1760,177,9724,1
+2025-06-27,Marketplace A,Peanut Butter,1858,187,10609,1
+2025-06-28,Marketplace A,Peanut Butter,2041,206,9731,1
+2025-06-29,Marketplace A,Peanut Butter,2098,212,11219,1
+2025-04-01,Marketplace A,Green Tea,4136,264,19247,1
+2025-04-02,Marketplace A,Green Tea,3704,237,12565,1
+2025-04-03,Marketplace A,Green Tea,3442,220,12764,1
+2025-04-04,Marketplace A,Green Tea,4070,260,15685,1
+2025-04-05,Marketplace A,Green Tea,3527,225,14350,1
+2025-04-06,Marketplace A,Green Tea,3504,224,12119,1
+2025-04-07,Marketplace A,Green Tea,3931,251,16495,1
+2025-04-08,Marketplace A,Green Tea,4002,256,16807,1
+2025-04-09,Marketplace A,Green Tea,3783,242,15127,1
+2025-04-10,Marketplace A,Green Tea,3604,230,13422,1
+2025-04-11,Marketplace A,Green Tea,3430,219,13112,1
+2025-04-12,Marketplace A,Green Tea,3791,242,12155,1
+2025-04-13,Marketplace A,Green Tea,3238,207,13651,1
+2025-04-14,Marketplace A,Green Tea,3437,220,12926,1
+2025-04-15,Marketplace A,Green Tea,4006,256,13723,1
+2025-04-16,Marketplace A,Green Tea,3906,250,15437,1
+2025-04-17,Marketplace A,Green Tea,4042,258,16824,1
+2025-04-18,Marketplace A,Green Tea,3858,247,15844,1
+2025-04-19,Marketplace A,Green Tea,3507,224,14769,1
+2025-04-20,Marketplace A,Green Tea,3872,247,17137,1
+2025-04-21,Marketplace A,Green Tea,3355,214,12601,1
+2025-04-22,Marketplace A,Green Tea,3922,251,15835,1
+2025-04-23,Marketplace A,Green Tea,4073,260,16550,1
+2025-04-24,Marketplace A,Green Tea,3537,226,11976,1
+2025-04-25,Marketplace A,Green Tea,3996,255,17550,1
+2025-04-26,Marketplace A,Green Tea,3772,241,14448,1
+2025-04-27,Marketplace A,Green Tea,3726,238,15119,1
+2025-04-28,Marketplace A,Green Tea,3316,212,13520,1
+2025-04-29,Marketplace A,Green Tea,3727,238,13552,1
+2025-04-30,Marketplace A,Green Tea,3959,253,16954,1
+2025-05-01,Marketplace A,Green Tea,3374,216,14654,1
+2025-05-02,Marketplace A,Green Tea,3653,233,14703,1
+2025-05-03,Marketplace A,Green Tea,3603,230,10131,1
+2025-05-04,Marketplace A,Green Tea,3394,217,15257,1
+2025-05-05,Marketplace A,Green Tea,3998,256,15588,1
+2025-05-06,Marketplace A,Green Tea,3766,241,13940,1
+2025-05-07,Marketplace A,Green Tea,3772,241,14051,1
+2025-05-08,Marketplace A,Green Tea,3985,255,14058,1
+2025-05-09,Marketplace A,Green Tea,3592,230,13688,1
+2025-05-10,Marketplace A,Green Tea,4499,288,18898,1
+2025-05-11,Marketplace A,Green Tea,3658,234,12872,1
+2025-05-12,Marketplace A,Green Tea,3499,224,14135,1
+2025-05-13,Marketplace A,Green Tea,3906,250,14535,1
+2025-05-14,Marketplace A,Green Tea,3850,246,14836,1
+2025-05-15,Marketplace A,Green Tea,3547,227,13514,1
+2025-05-16,Marketplace A,Green Tea,3561,228,14518,1
+2025-05-17,Marketplace A,Green Tea,3954,253,17227,1
+2025-05-18,Marketplace A,Green Tea,3833,245,15147,1
+2025-05-19,Marketplace A,Green Tea,3861,247,16647,1
+2025-05-20,Marketplace A,Green Tea,3965,253,18019,1
+2025-05-21,Marketplace A,Green Tea,3632,232,12287,1
+2025-05-22,Marketplace A,Green Tea,4055,259,17302,1
+2025-05-23,Marketplace A,Green Tea,3777,241,14495,1
+2025-05-24,Marketplace A,Green Tea,3934,251,15277,1
+2025-05-25,Marketplace A,Green Tea,3563,228,15475,1
+2025-05-26,Marketplace A,Green Tea,3942,252,15236,1
+2025-05-27,Marketplace A,Green Tea,3835,245,14227,1
+2025-05-28,Marketplace A,Green Tea,4333,277,19322,1
+2025-05-29,Marketplace A,Green Tea,3739,239,16359,1
+2025-05-30,Marketplace A,Green Tea,4119,263,16995,1
+2025-05-31,Marketplace A,Green Tea,3918,250,19906,1
+2025-06-01,Marketplace A,Green Tea,4130,264,14757,1
+2025-06-02,Marketplace A,Green Tea,3829,245,12716,1
+2025-06-03,Marketplace A,Green Tea,3885,248,15072,1
+2025-06-04,Marketplace A,Green Tea,3274,209,11511,1
+2025-06-05,Marketplace A,Green Tea,6781,434,21941,1
+2025-06-06,Marketplace A,Green Tea,7803,499,21059,1
+2025-06-07,Marketplace A,Green Tea,7530,482,20734,1
+2025-06-08,Marketplace A,Green Tea,3951,253,15686,1
+2025-06-09,Marketplace A,Green Tea,3717,238,13507,1
+2025-06-10,Marketplace A,Green Tea,3954,253,12679,1
+2025-06-11,Marketplace A,Green Tea,3696,236,13597,1
+2025-06-12,Marketplace A,Green Tea,3764,241,15977,1
+2025-06-13,Marketplace A,Green Tea,4052,259,16450,1
+2025-06-14,Marketplace A,Green Tea,7126,456,23582,1
+2025-06-15,Marketplace A,Green Tea,6519,417,24354,1
+2025-06-16,Marketplace A,Green Tea,6714,430,22932,1
+2025-06-17,Marketplace A,Green Tea,3830,245,15106,1
+2025-06-18,Marketplace A,Green Tea,3745,239,13743,1
+2025-06-19,Marketplace A,Green Tea,3754,240,15580,1
+2025-06-20,Marketplace A,Green Tea,3564,228,16402,1
+2025-06-21,Marketplace A,Green Tea,3905,250,17689,1
+2025-06-22,Marketplace A,Green Tea,3540,226,15356,1
+2025-06-23,Marketplace A,Green Tea,3559,227,12988,1
+2025-06-24,Marketplace A,Green Tea,4064,260,17058,1
+2025-06-25,Marketplace A,Green Tea,4189,268,17794,1
+2025-06-26,Marketplace A,Green Tea,4194,268,18673,1
+2025-06-27,Marketplace A,Green Tea,3856,246,13366,1
+2025-06-28,Marketplace A,Green Tea,3655,234,13495,1
+2025-06-29,Marketplace A,Green Tea,3944,252,15863,1
+2025-04-01,Marketplace A,Trail Mix,2043,230,5688,1
+2025-04-02,Marketplace A,Trail Mix,2218,250,6077,1
+2025-04-03,Marketplace A,Trail Mix,2019,227,4877,1
+2025-04-04,Marketplace A,Trail Mix,2105,237,5592,1
+2025-04-05,Marketplace A,Trail Mix,1819,205,5339,1
+2025-04-06,Marketplace A,Trail Mix,2105,237,4719,1
+2025-04-07,Marketplace A,Trail Mix,1997,225,5984,1
+2025-04-08,Marketplace A,Trail Mix,2168,244,6621,1
+2025-04-09,Marketplace A,Trail Mix,2059,232,6466,1
+2025-04-10,Marketplace A,Trail Mix,2233,251,5903,1
+2025-04-11,Marketplace A,Trail Mix,2014,227,4762,1
+2025-04-12,Marketplace A,Trail Mix,1901,214,5181,1
+2025-04-13,Marketplace A,Trail Mix,2110,237,5303,1
+2025-04-14,Marketplace A,Trail Mix,2152,242,4972,1
+2025-04-15,Marketplace A,Trail Mix,1987,224,5148,1
+2025-04-16,Marketplace A,Trail Mix,1919,216,4631,1
+2025-04-17,Marketplace A,Trail Mix,2174,245,7266,1
+2025-04-18,Marketplace A,Trail Mix,2211,249,6660,1
+2025-04-19,Marketplace A,Trail Mix,2171,244,6621,1
+2025-04-20,Marketplace A,Trail Mix,2091,235,5213,1
+2025-04-21,Marketplace A,Trail Mix,2080,234,6630,1
+2025-04-22,Marketplace A,Trail Mix,2283,257,6161,1
+2025-04-23,Marketplace A,Trail Mix,2180,245,6630,1
+2025-04-24,Marketplace A,Trail Mix,1967,221,4953,1
+2025-04-25,Marketplace A,Trail Mix,1946,219,5796,1
+2025-04-26,Marketplace A,Trail Mix,2158,243,5038,1
+2025-04-27,Marketplace A,Trail Mix,2171,244,5981,1
+2025-04-28,Marketplace A,Trail Mix,2004,226,5482,1
+2025-04-29,Marketplace A,Trail Mix,1986,224,4807,1
+2025-04-30,Marketplace A,Trail Mix,2200,248,6185,1
+2025-05-01,Marketplace A,Trail Mix,2041,230,5397,1
+2025-05-02,Marketplace A,Trail Mix,2184,246,5881,1
+2025-05-03,Marketplace A,Trail Mix,1943,219,5848,1
+2025-05-04,Marketplace A,Trail Mix,1958,220,6197,1
+2025-05-05,Marketplace A,Trail Mix,1868,210,5132,1
+2025-05-06,Marketplace A,Trail Mix,2076,234,6567,1
+2025-05-07,Marketplace A,Trail Mix,2030,229,6261,1
+2025-05-08,Marketplace A,Trail Mix,1872,211,5637,1
+2025-05-09,Marketplace A,Trail Mix,3975,448,9784,1
+2025-05-10,Marketplace A,Trail Mix,8716,983,10566,1
+2025-05-11,Marketplace A,Trail Mix,8881,1001,14241,1
+2025-05-12,Marketplace A,Trail Mix,5151,581,9790,1
+2025-05-13,Marketplace A,Trail Mix,2201,248,5930,1
+2025-05-14,Marketplace A,Trail Mix,2142,241,5904,1
+2025-05-15,Marketplace A,Trail Mix,2039,230,6298,1
+2025-05-16,Marketplace A,Trail Mix,1932,217,6068,1
+2025-05-17,Marketplace A,Trail Mix,1998,225,6006,1
+2025-05-18,Marketplace A,Trail Mix,2033,229,5043,1
+2025-05-19,Marketplace A,Trail Mix,2236,252,5358,1
+2025-05-20,Marketplace A,Trail Mix,1965,221,5537,1
+2025-05-21,Marketplace A,Trail Mix,2012,226,6004,1
+2025-05-22,Marketplace A,Trail Mix,2079,234,5431,1
+2025-05-23,Marketplace A,Trail Mix,2129,240,6498,1
+2025-05-24,Marketplace A,Trail Mix,2215,249,6593,1
+2025-05-25,Marketplace A,Trail Mix,2245,253,6605,1
+2025-05-26,Marketplace A,Trail Mix,2061,232,5347,1
+2025-05-27,Marketplace A,Trail Mix,2320,261,7319,1
+2025-05-28,Marketplace A,Trail Mix,2164,244,6660,1
+2025-05-29,Marketplace A,Trail Mix,1982,223,6317,1
+2025-05-30,Marketplace A,Trail Mix,1958,220,5706,1
+2025-05-31,Marketplace A,Trail Mix,2028,228,0,0
+2025-06-01,Marketplace A,Trail Mix,2048,231,0,0
+2025-06-02,Marketplace A,Trail Mix,2178,245,0,0
+2025-06-03,Marketplace A,Trail Mix,1978,223,0,0
+2025-06-04,Marketplace A,Trail Mix,2009,226,0,0
+2025-06-05,Marketplace A,Trail Mix,1974,222,0,0
+2025-06-06,Marketplace A,Trail Mix,2113,238,0,0
+2025-06-07,Marketplace A,Trail Mix,1899,214,0,0
+2025-06-08,Marketplace A,Trail Mix,2148,242,0,0
+2025-06-09,Marketplace A,Trail Mix,1981,223,0,0
+2025-06-10,Marketplace A,Trail Mix,2053,231,5948,1
+2025-06-11,Marketplace A,Trail Mix,2133,240,6093,1
+2025-06-12,Marketplace A,Trail Mix,2117,238,6968,1
+2025-06-13,Marketplace A,Trail Mix,2426,273,6185,1
+2025-06-14,Marketplace A,Trail Mix,1966,221,6248,1
+2025-06-15,Marketplace A,Trail Mix,1820,205,4994,1
+2025-06-16,Marketplace A,Trail Mix,1916,216,5520,1
+2025-06-17,Marketplace A,Trail Mix,2183,246,5368,1
+2025-06-18,Marketplace A,Trail Mix,1946,219,5472,1
+2025-06-19,Marketplace A,Trail Mix,2207,248,5863,1
+2025-06-20,Marketplace A,Trail Mix,2052,231,5692,1
+2025-06-21,Marketplace A,Trail Mix,2172,244,6202,1
+2025-06-22,Marketplace A,Trail Mix,1889,213,5554,1
+2025-06-23,Marketplace A,Trail Mix,2209,249,6709,1
+2025-06-24,Marketplace A,Trail Mix,2223,250,6222,1
+2025-06-25,Marketplace A,Trail Mix,1963,221,5016,1
+2025-06-26,Marketplace A,Trail Mix,2244,253,6936,1
+2025-06-27,Marketplace A,Trail Mix,2407,271,6806,1
+2025-06-28,Marketplace A,Trail Mix,2079,234,5480,1
+2025-06-29,Marketplace A,Trail Mix,1963,221,6258,1
+2025-04-01,Marketplace A,Protein Bar,2038,130,7163,1
+2025-04-02,Marketplace A,Protein Bar,2372,151,8318,1
+2025-04-03,Marketplace A,Protein Bar,2181,139,8339,1
+2025-04-04,Marketplace A,Protein Bar,2178,139,7416,1
+2025-04-05,Marketplace A,Protein Bar,2027,129,7393,1
+2025-04-06,Marketplace A,Protein Bar,2100,134,9509,1
+2025-04-07,Marketplace A,Protein Bar,2164,138,7906,1
+2025-04-08,Marketplace A,Protein Bar,2107,134,7580,1
+2025-04-09,Marketplace A,Protein Bar,2103,134,8474,1
+2025-04-10,Marketplace A,Protein Bar,1894,121,6333,1
+2025-04-11,Marketplace A,Protein Bar,2016,128,8494,1
+2025-04-12,Marketplace A,Protein Bar,2059,131,7628,1
+2025-04-13,Marketplace A,Protein Bar,2188,139,7164,1
+2025-04-14,Marketplace A,Protein Bar,2182,139,7962,1
+2025-04-15,Marketplace A,Protein Bar,2114,135,7289,1
+2025-04-16,Marketplace A,Protein Bar,2024,129,8007,1
+2025-04-17,Marketplace A,Protein Bar,2024,129,7149,1
+2025-04-18,Marketplace A,Protein Bar,2147,137,8516,1
+2025-04-19,Marketplace A,Protein Bar,1944,124,5826,1
+2025-04-20,Marketplace A,Protein Bar,2087,133,7392,1
+2025-04-21,Marketplace A,Protein Bar,2075,132,8115,1
+2025-04-22,Marketplace A,Protein Bar,2083,133,8096,1
+2025-04-23,Marketplace A,Protein Bar,2324,148,8658,1
+2025-04-24,Marketplace A,Protein Bar,2096,134,8337,1
+2025-04-25,Marketplace A,Protein Bar,2223,142,8866,1
+2025-04-26,Marketplace A,Protein Bar,2316,148,8573,1
+2025-04-27,Marketplace A,Protein Bar,2180,139,8238,1
+2025-04-28,Marketplace A,Protein Bar,2115,135,8526,1
+2025-04-29,Marketplace A,Protein Bar,1956,125,7360,1
+2025-04-30,Marketplace A,Protein Bar,2319,148,6407,1
+2025-05-01,Marketplace A,Protein Bar,1974,126,6166,1
+2025-05-02,Marketplace A,Protein Bar,1856,118,6424,1
+2025-05-03,Marketplace A,Protein Bar,2249,143,8888,1
+2025-05-04,Marketplace A,Protein Bar,1928,123,7183,1
+2025-05-05,Marketplace A,Protein Bar,1962,125,7727,1
+2025-05-06,Marketplace A,Protein Bar,2023,129,8232,1
+2025-05-07,Marketplace A,Protein Bar,1962,125,7654,1
+2025-05-08,Marketplace A,Protein Bar,1836,117,6160,1
+2025-05-09,Marketplace A,Protein Bar,2136,136,8561,1
+2025-05-10,Marketplace A,Protein Bar,2172,139,6960,1
+2025-05-11,Marketplace A,Protein Bar,2207,141,7120,1
+2025-05-12,Marketplace A,Protein Bar,2107,134,7446,1
+2025-05-13,Marketplace A,Protein Bar,2060,131,5892,1
+2025-05-14,Marketplace A,Protein Bar,2043,130,8796,1
+2025-05-15,Marketplace A,Protein Bar,2264,144,10319,1
+2025-05-16,Marketplace A,Protein Bar,2216,141,8037,1
+2025-05-17,Marketplace A,Protein Bar,2054,131,7286,1
+2025-05-18,Marketplace A,Protein Bar,2149,137,6268,1
+2025-05-19,Marketplace A,Protein Bar,1960,125,7600,1
+2025-05-20,Marketplace A,Protein Bar,2173,139,7440,1
+2025-05-21,Marketplace A,Protein Bar,1973,126,6386,1
+2025-05-22,Marketplace A,Protein Bar,2091,133,6623,1
+2025-05-23,Marketplace A,Protein Bar,2079,133,7552,1
+2025-05-24,Marketplace A,Protein Bar,1770,113,6362,1
+2025-05-25,Marketplace A,Protein Bar,2193,140,7952,1
+2025-05-26,Marketplace A,Protein Bar,2105,134,7254,1
+2025-05-27,Marketplace A,Protein Bar,4478,286,9704,1
+2025-05-28,Marketplace A,Protein Bar,4496,287,13436,1
+2025-05-29,Marketplace A,Protein Bar,4668,298,12911,1
+2025-05-30,Marketplace A,Protein Bar,2087,133,7207,1
+2025-05-31,Marketplace A,Protein Bar,2164,138,6865,1
+2025-06-01,Marketplace A,Protein Bar,2126,136,7012,1
+2025-06-02,Marketplace A,Protein Bar,2184,139,8568,1
+2025-06-03,Marketplace A,Protein Bar,2138,136,8244,1
+2025-06-04,Marketplace A,Protein Bar,1931,123,7288,1
+2025-06-05,Marketplace A,Protein Bar,1931,123,7932,1
+2025-06-06,Marketplace A,Protein Bar,2167,138,7512,1
+2025-06-07,Marketplace A,Protein Bar,2157,138,9053,1
+2025-06-08,Marketplace A,Protein Bar,2107,134,7865,1
+2025-06-09,Marketplace A,Protein Bar,1943,124,6597,1
+2025-06-10,Marketplace A,Protein Bar,2019,129,7793,1
+2025-06-11,Marketplace A,Protein Bar,2006,128,7602,1
+2025-06-12,Marketplace A,Protein Bar,2192,140,7485,1
+2025-06-13,Marketplace A,Protein Bar,2007,128,8692,1
+2025-06-14,Marketplace A,Protein Bar,1938,123,5946,1
+2025-06-15,Marketplace A,Protein Bar,2008,128,7567,1
+2025-06-16,Marketplace A,Protein Bar,2147,137,8211,1
+2025-06-17,Marketplace A,Protein Bar,2308,147,7873,1
+2025-06-18,Marketplace A,Protein Bar,2047,130,7560,1
+2025-06-19,Marketplace A,Protein Bar,2250,143,9354,1
+2025-06-20,Marketplace A,Protein Bar,4079,261,10040,1
+2025-06-21,Marketplace A,Protein Bar,4083,261,10085,1
+2025-06-22,Marketplace A,Protein Bar,3979,254,10818,1
+2025-06-23,Marketplace A,Protein Bar,2209,141,8537,1
+2025-06-24,Marketplace A,Protein Bar,2049,131,8381,1
+2025-06-25,Marketplace A,Protein Bar,2229,142,8677,1
+2025-06-26,Marketplace A,Protein Bar,2060,131,6728,1
+2025-06-27,Marketplace A,Protein Bar,2330,149,9526,1
+2025-06-28,Marketplace A,Protein Bar,2139,136,8431,1
+2025-06-29,Marketplace A,Protein Bar,2119,135,8595,1
+2025-04-01,Marketplace A,Sesame Oil,2707,173,7639,1
+2025-04-02,Marketplace A,Sesame Oil,2779,178,8278,1
+2025-04-03,Marketplace A,Sesame Oil,2598,166,7388,1
+2025-04-04,Marketplace A,Sesame Oil,2602,166,7530,1
+2025-04-05,Marketplace A,Sesame Oil,2851,182,8452,1
+2025-04-06,Marketplace A,Sesame Oil,2425,155,7603,1
+2025-04-07,Marketplace A,Sesame Oil,2581,165,6157,1
+2025-04-08,Marketplace A,Sesame Oil,2782,178,7059,1
+2025-04-09,Marketplace A,Sesame Oil,2903,186,9147,1
+2025-04-10,Marketplace A,Sesame Oil,2824,181,8404,1
+2025-04-11,Marketplace A,Sesame Oil,3044,195,9254,1
+2025-04-12,Marketplace A,Sesame Oil,2829,181,7375,1
+2025-04-13,Marketplace A,Sesame Oil,2896,185,9644,1
+2025-04-14,Marketplace A,Sesame Oil,2914,187,8540,1
+2025-04-15,Marketplace A,Sesame Oil,2785,178,7882,1
+2025-04-16,Marketplace A,Sesame Oil,2558,164,6761,1
+2025-04-17,Marketplace A,Sesame Oil,2730,175,8061,1
+2025-04-18,Marketplace A,Sesame Oil,2742,175,8080,1
+2025-04-19,Marketplace A,Sesame Oil,2631,168,7539,1
+2025-04-20,Marketplace A,Sesame Oil,2887,185,9717,1
+2025-04-21,Marketplace A,Sesame Oil,2686,172,8712,1
+2025-04-22,Marketplace A,Sesame Oil,2526,162,7321,1
+2025-04-23,Marketplace A,Sesame Oil,2772,177,7581,1
+2025-04-24,Marketplace A,Sesame Oil,2605,167,7231,1
+2025-04-25,Marketplace A,Sesame Oil,2861,183,8588,1
+2025-04-26,Marketplace A,Sesame Oil,2336,149,4913,1
+2025-04-27,Marketplace A,Sesame Oil,2489,159,7450,1
+2025-04-28,Marketplace A,Sesame Oil,2774,178,7882,1
+2025-04-29,Marketplace A,Sesame Oil,2814,180,9904,1
+2025-04-30,Marketplace A,Sesame Oil,2786,178,8452,1
+2025-05-01,Marketplace A,Sesame Oil,3025,194,8649,1
+2025-05-02,Marketplace A,Sesame Oil,2731,175,7984,1
+2025-05-03,Marketplace A,Sesame Oil,2687,172,7329,1
+2025-05-04,Marketplace A,Sesame Oil,2911,186,7886,1
+2025-05-05,Marketplace A,Sesame Oil,2718,174,7861,1
+2025-05-06,Marketplace A,Sesame Oil,2838,182,0,0
+2025-05-07,Marketplace A,Sesame Oil,2983,191,0,0
+2025-05-08,Marketplace A,Sesame Oil,2746,176,0,0
+2025-05-09,Marketplace A,Sesame Oil,2755,176,0,0
+2025-05-10,Marketplace A,Sesame Oil,2672,171,0,0
+2025-05-11,Marketplace A,Sesame Oil,2839,182,0,0
+2025-05-12,Marketplace A,Sesame Oil,2878,184,0,0
+2025-05-13,Marketplace A,Sesame Oil,5461,350,0,0
+2025-05-14,Marketplace A,Sesame Oil,5348,343,0,0
+2025-05-15,Marketplace A,Sesame Oil,5760,369,11886,1
+2025-05-16,Marketplace A,Sesame Oil,2804,179,8198,1
+2025-05-17,Marketplace A,Sesame Oil,2801,179,8285,1
+2025-05-18,Marketplace A,Sesame Oil,2732,175,8845,1
+2025-05-19,Marketplace A,Sesame Oil,2992,192,9303,1
+2025-05-20,Marketplace A,Sesame Oil,2795,179,8139,1
+2025-05-21,Marketplace A,Sesame Oil,2734,175,9488,1
+2025-05-22,Marketplace A,Sesame Oil,2566,164,8147,1
+2025-05-23,Marketplace A,Sesame Oil,5744,368,14376,1
+2025-05-24,Marketplace A,Sesame Oil,6087,390,12393,1
+2025-05-25,Marketplace A,Sesame Oil,4898,314,12078,1
+2025-05-26,Marketplace A,Sesame Oil,2599,166,7833,1
+2025-05-27,Marketplace A,Sesame Oil,2632,168,7815,1
+2025-05-28,Marketplace A,Sesame Oil,2648,169,6930,1
+2025-05-29,Marketplace A,Sesame Oil,2792,179,8354,1
+2025-05-30,Marketplace A,Sesame Oil,2721,174,6798,1
+2025-05-31,Marketplace A,Sesame Oil,2807,180,8509,1
+2025-06-01,Marketplace A,Sesame Oil,2833,181,9684,1
+2025-06-02,Marketplace A,Sesame Oil,3010,193,9780,1
+2025-06-03,Marketplace A,Sesame Oil,2744,176,8253,1
+2025-06-04,Marketplace A,Sesame Oil,2844,182,8069,1
+2025-06-05,Marketplace A,Sesame Oil,2749,176,8639,1
+2025-06-06,Marketplace A,Sesame Oil,2814,180,7373,1
+2025-06-07,Marketplace A,Sesame Oil,2731,175,7023,1
+2025-06-08,Marketplace A,Sesame Oil,2597,166,6607,1
+2025-06-09,Marketplace A,Sesame Oil,2853,183,8655,1
+2025-06-10,Marketplace A,Sesame Oil,2968,190,7535,1
+2025-06-11,Marketplace A,Sesame Oil,2633,168,8136,1
+2025-06-12,Marketplace A,Sesame Oil,2783,178,8944,1
+2025-06-13,Marketplace A,Sesame Oil,2783,178,8675,1
+2025-06-14,Marketplace A,Sesame Oil,2437,156,7040,1
+2025-06-15,Marketplace A,Sesame Oil,3110,199,9457,1
+2025-06-16,Marketplace A,Sesame Oil,3031,194,7796,1
+2025-06-17,Marketplace A,Sesame Oil,2984,191,8881,1
+2025-06-18,Marketplace A,Sesame Oil,2954,189,10049,1
+2025-06-19,Marketplace A,Sesame Oil,2647,169,8841,1
+2025-06-20,Marketplace A,Sesame Oil,2383,152,5865,1
+2025-06-21,Marketplace A,Sesame Oil,2778,178,8048,1
+2025-06-22,Marketplace A,Sesame Oil,2802,179,7902,1
+2025-06-23,Marketplace A,Sesame Oil,2744,176,8725,1
+2025-06-24,Marketplace A,Sesame Oil,2716,174,8133,1
+2025-06-25,Marketplace A,Sesame Oil,2952,189,8524,1
+2025-06-26,Marketplace A,Sesame Oil,2917,187,7968,1
+2025-06-27,Marketplace A,Sesame Oil,2785,178,8243,1
+2025-06-28,Marketplace A,Sesame Oil,2705,173,7774,1
+2025-06-29,Marketplace A,Sesame Oil,3165,203,9283,1
+2025-04-01,Marketplace A,Pasta,955,69,4138,1
+2025-04-02,Marketplace A,Pasta,942,69,3926,1
+2025-04-03,Marketplace A,Pasta,944,69,3506,1
+2025-04-04,Marketplace A,Pasta,997,73,4082,1
+2025-04-05,Marketplace A,Pasta,990,72,3814,1
+2025-04-06,Marketplace A,Pasta,1022,74,4269,1
+2025-04-07,Marketplace A,Pasta,968,70,4223,1
+2025-04-08,Marketplace A,Pasta,977,71,3747,1
+2025-04-09,Marketplace A,Pasta,933,68,3899,1
+2025-04-10,Marketplace A,Pasta,873,63,3852,1
+2025-04-11,Marketplace A,Pasta,865,63,3484,1
+2025-04-12,Marketplace A,Pasta,959,70,3315,1
+2025-04-13,Marketplace A,Pasta,937,68,3597,1
+2025-04-14,Marketplace A,Pasta,960,70,3394,1
+2025-04-15,Marketplace A,Pasta,802,58,3425,1
+2025-04-16,Marketplace A,Pasta,917,67,3633,1
+2025-04-17,Marketplace A,Pasta,935,68,3745,1
+2025-04-18,Marketplace A,Pasta,908,66,4148,1
+2025-04-19,Marketplace A,Pasta,913,66,3810,1
+2025-04-20,Marketplace A,Pasta,828,60,3260,1
+2025-04-21,Marketplace A,Pasta,921,67,2929,1
+2025-04-22,Marketplace A,Pasta,997,73,3665,1
+2025-04-23,Marketplace A,Pasta,864,63,3119,1
+2025-04-24,Marketplace A,Pasta,957,70,3642,1
+2025-04-25,Marketplace A,Pasta,887,64,3012,1
+2025-04-26,Marketplace A,Pasta,936,68,3858,1
+2025-04-27,Marketplace A,Pasta,1005,73,4387,1
+2025-04-28,Marketplace A,Pasta,930,68,3477,1
+2025-04-29,Marketplace A,Pasta,947,69,3136,1
+2025-04-30,Marketplace A,Pasta,962,70,3771,1
+2025-05-01,Marketplace A,Pasta,925,67,3502,1
+2025-05-02,Marketplace A,Pasta,996,73,4248,1
+2025-05-03,Marketplace A,Pasta,816,59,3146,1
+2025-05-04,Marketplace A,Pasta,909,66,3263,1
+2025-05-05,Marketplace A,Pasta,821,60,2743,1
+2025-05-06,Marketplace A,Pasta,843,61,3271,1
+2025-05-07,Marketplace A,Pasta,926,67,2752,1
+2025-05-08,Marketplace A,Pasta,860,63,2966,1
+2025-05-09,Marketplace A,Pasta,904,66,3758,1
+2025-05-10,Marketplace A,Pasta,1002,73,3823,1
+2025-05-11,Marketplace A,Pasta,957,70,3693,1
+2025-05-12,Marketplace A,Pasta,1135,83,4294,1
+2025-05-13,Marketplace A,Pasta,922,67,3077,1
+2025-05-14,Marketplace A,Pasta,931,68,3469,1
+2025-05-15,Marketplace A,Pasta,791,57,3205,1
+2025-05-16,Marketplace A,Pasta,926,67,3776,1
+2025-05-17,Marketplace A,Pasta,902,66,3132,1
+2025-05-18,Marketplace A,Pasta,954,69,3726,1
+2025-05-19,Marketplace A,Pasta,930,68,3935,1
+2025-05-20,Marketplace A,Pasta,892,65,3543,1
+2025-05-21,Marketplace A,Pasta,819,60,3655,1
+2025-05-22,Marketplace A,Pasta,970,71,3763,1
+2025-05-23,Marketplace A,Pasta,888,65,2879,1
+2025-05-24,Marketplace A,Pasta,831,60,3218,1
+2025-05-25,Marketplace A,Pasta,949,69,3735,1
+2025-05-26,Marketplace A,Pasta,816,59,3373,1
+2025-05-27,Marketplace A,Pasta,892,65,3632,1
+2025-05-28,Marketplace A,Pasta,811,59,3621,1
+2025-05-29,Marketplace A,Pasta,909,66,3739,1
+2025-05-30,Marketplace A,Pasta,1440,105,4923,1
+2025-05-31,Marketplace A,Pasta,1884,138,5066,1
+2025-06-01,Marketplace A,Pasta,1711,125,5023,1
+2025-06-02,Marketplace A,Pasta,951,69,4169,1
+2025-06-03,Marketplace A,Pasta,1759,128,6187,1
+2025-06-04,Marketplace A,Pasta,1791,131,5423,1
+2025-06-05,Marketplace A,Pasta,1811,132,5367,1
+2025-06-06,Marketplace A,Pasta,940,68,3576,1
+2025-06-07,Marketplace A,Pasta,864,63,3432,1
+2025-06-08,Marketplace A,Pasta,934,68,3645,1
+2025-06-09,Marketplace A,Pasta,837,61,3090,1
+2025-06-10,Marketplace A,Pasta,904,66,3825,1
+2025-06-11,Marketplace A,Pasta,947,69,3274,1
+2025-06-12,Marketplace A,Pasta,864,63,3402,1
+2025-06-13,Marketplace A,Pasta,949,69,3744,1
+2025-06-14,Marketplace A,Pasta,898,65,3712,1
+2025-06-15,Marketplace A,Pasta,1058,77,4040,1
+2025-06-16,Marketplace A,Pasta,904,66,3174,1
+2025-06-17,Marketplace A,Pasta,953,69,3660,1
+2025-06-18,Marketplace A,Pasta,959,70,3341,1
+2025-06-19,Marketplace A,Pasta,933,68,3491,1
+2025-06-20,Marketplace A,Pasta,943,69,3380,1
+2025-06-21,Marketplace A,Pasta,910,66,4384,1
+2025-06-22,Marketplace A,Pasta,933,68,2837,1
+2025-06-23,Marketplace A,Pasta,936,68,3194,1
+2025-06-24,Marketplace A,Pasta,972,71,4232,1
+2025-06-25,Marketplace A,Pasta,997,73,3787,1
+2025-06-26,Marketplace A,Pasta,926,67,3099,1
+2025-06-27,Marketplace A,Pasta,1006,73,4144,1
+2025-06-28,Marketplace A,Pasta,927,67,4350,1
+2025-06-29,Marketplace A,Pasta,875,64,3405,1
+2025-04-01,Marketplace A,Filter Coffee,2618,343,6183,1
+2025-04-02,Marketplace A,Filter Coffee,2615,342,5854,1
+2025-04-03,Marketplace A,Filter Coffee,2483,325,6646,1
+2025-04-04,Marketplace A,Filter Coffee,2497,327,6046,1
+2025-04-05,Marketplace A,Filter Coffee,2491,326,6149,1
+2025-04-06,Marketplace A,Filter Coffee,2465,323,6178,1
+2025-04-07,Marketplace A,Filter Coffee,2502,327,7413,1
+2025-04-08,Marketplace A,Filter Coffee,2499,327,6506,1
+2025-04-09,Marketplace A,Filter Coffee,2656,348,7323,1
+2025-04-10,Marketplace A,Filter Coffee,2367,310,6295,1
+2025-04-11,Marketplace A,Filter Coffee,5926,776,11447,1
+2025-04-12,Marketplace A,Filter Coffee,6358,833,10596,1
+2025-04-13,Marketplace A,Filter Coffee,5812,761,10070,1
+2025-04-14,Marketplace A,Filter Coffee,2514,329,7164,1
+2025-04-15,Marketplace A,Filter Coffee,2442,320,6278,1
+2025-04-16,Marketplace A,Filter Coffee,2507,328,5334,1
+2025-04-17,Marketplace A,Filter Coffee,2400,314,5308,1
+2025-04-18,Marketplace A,Filter Coffee,2625,344,6349,1
+2025-04-19,Marketplace A,Filter Coffee,2571,337,6818,1
+2025-04-20,Marketplace A,Filter Coffee,2704,354,6311,1
+2025-04-21,Marketplace A,Filter Coffee,2629,344,7631,1
+2025-04-22,Marketplace A,Filter Coffee,2711,355,7139,1
+2025-04-23,Marketplace A,Filter Coffee,2822,369,6947,1
+2025-04-24,Marketplace A,Filter Coffee,2739,359,6086,1
+2025-04-25,Marketplace A,Filter Coffee,3017,395,8156,1
+2025-04-26,Marketplace A,Filter Coffee,2769,363,7426,1
+2025-04-27,Marketplace A,Filter Coffee,2523,330,5641,1
+2025-04-28,Marketplace A,Filter Coffee,2690,352,7683,1
+2025-04-29,Marketplace A,Filter Coffee,2714,355,7685,1
+2025-04-30,Marketplace A,Filter Coffee,2614,342,7567,1
+2025-05-01,Marketplace A,Filter Coffee,2712,355,6828,1
+2025-05-02,Marketplace A,Filter Coffee,2688,352,7412,1
+2025-05-03,Marketplace A,Filter Coffee,2805,367,5640,1
+2025-05-04,Marketplace A,Filter Coffee,2581,338,6782,1
+2025-05-05,Marketplace A,Filter Coffee,2455,321,5936,1
+2025-05-06,Marketplace A,Filter Coffee,2532,331,6323,1
+2025-05-07,Marketplace A,Filter Coffee,2300,301,6058,1
+2025-05-08,Marketplace A,Filter Coffee,2186,286,5122,1
+2025-05-09,Marketplace A,Filter Coffee,2434,319,6017,1
+2025-05-10,Marketplace A,Filter Coffee,2513,329,5704,1
+2025-05-11,Marketplace A,Filter Coffee,2485,325,5763,1
+2025-05-12,Marketplace A,Filter Coffee,2776,363,6205,1
+2025-05-13,Marketplace A,Filter Coffee,2422,317,6305,1
+2025-05-14,Marketplace A,Filter Coffee,2403,314,6800,1
+2025-05-15,Marketplace A,Filter Coffee,6078,796,9292,1
+2025-05-16,Marketplace A,Filter Coffee,4934,646,7920,1
+2025-05-17,Marketplace A,Filter Coffee,5683,744,9762,1
+2025-05-18,Marketplace A,Filter Coffee,2574,337,6727,1
+2025-05-19,Marketplace A,Filter Coffee,2195,287,5655,1
+2025-05-20,Marketplace A,Filter Coffee,2744,359,6091,1
+2025-05-21,Marketplace A,Filter Coffee,2540,333,6380,1
+2025-05-22,Marketplace A,Filter Coffee,2650,347,6095,1
+2025-05-23,Marketplace A,Filter Coffee,2627,344,6317,1
+2025-05-24,Marketplace A,Filter Coffee,2645,346,6550,1
+2025-05-25,Marketplace A,Filter Coffee,2733,358,6563,1
+2025-05-26,Marketplace A,Filter Coffee,2930,384,7686,1
+2025-05-27,Marketplace A,Filter Coffee,2635,345,6276,1
+2025-05-28,Marketplace A,Filter Coffee,2564,336,7398,1
+2025-05-29,Marketplace A,Filter Coffee,2733,358,6937,1
+2025-05-30,Marketplace A,Filter Coffee,2666,349,0,0
+2025-05-31,Marketplace A,Filter Coffee,2201,288,0,0
+2025-06-01,Marketplace A,Filter Coffee,2663,349,0,0
+2025-06-02,Marketplace A,Filter Coffee,2532,331,0,0
+2025-06-03,Marketplace A,Filter Coffee,2555,335,0,0
+2025-06-04,Marketplace A,Filter Coffee,2368,310,0,0
+2025-06-05,Marketplace A,Filter Coffee,2887,378,0,0
+2025-06-06,Marketplace A,Filter Coffee,2669,349,6614,1
+2025-06-07,Marketplace A,Filter Coffee,2522,330,6846,1
+2025-06-08,Marketplace A,Filter Coffee,2526,331,5980,1
+2025-06-09,Marketplace A,Filter Coffee,2562,335,6747,1
+2025-06-10,Marketplace A,Filter Coffee,2575,337,5823,1
+2025-06-11,Marketplace A,Filter Coffee,2713,355,7043,1
+2025-06-12,Marketplace A,Filter Coffee,2651,347,7031,1
+2025-06-13,Marketplace A,Filter Coffee,2512,329,5967,1
+2025-06-14,Marketplace A,Filter Coffee,2553,334,6638,1
+2025-06-15,Marketplace A,Filter Coffee,2685,352,5498,1
+2025-06-16,Marketplace A,Filter Coffee,2439,319,6062,1
+2025-06-17,Marketplace A,Filter Coffee,2527,331,6178,1
+2025-06-18,Marketplace A,Filter Coffee,2740,359,7302,1
+2025-06-19,Marketplace A,Filter Coffee,2592,339,6478,1
+2025-06-20,Marketplace A,Filter Coffee,2815,369,7777,1
+2025-06-21,Marketplace A,Filter Coffee,2416,316,7204,1
+2025-06-22,Marketplace A,Filter Coffee,2523,330,6397,1
+2025-06-23,Marketplace A,Filter Coffee,2468,323,6735,1
+2025-06-24,Marketplace A,Filter Coffee,2460,322,7198,1
+2025-06-25,Marketplace A,Filter Coffee,2712,355,7454,1
+2025-06-26,Marketplace A,Filter Coffee,2760,361,7683,1
+2025-06-27,Marketplace A,Filter Coffee,2611,342,6430,1
+2025-06-28,Marketplace A,Filter Coffee,2579,338,6737,1
+2025-06-29,Marketplace A,Filter Coffee,2874,376,6519,1
+2025-04-01,Marketplace B,Rolled Oats,1291,145,3455,1
+2025-04-02,Marketplace B,Rolled Oats,1537,173,3860,1
+2025-04-03,Marketplace B,Rolled Oats,1581,178,3691,1
+2025-04-04,Marketplace B,Rolled Oats,1570,177,4224,1
+2025-04-05,Marketplace B,Rolled Oats,1490,168,3335,1
+2025-04-06,Marketplace B,Rolled Oats,1565,176,3874,1
+2025-04-07,Marketplace B,Rolled Oats,1455,164,3527,1
+2025-04-08,Marketplace B,Rolled Oats,1397,157,3299,1
+2025-04-09,Marketplace B,Rolled Oats,1448,163,3527,1
+2025-04-10,Marketplace B,Rolled Oats,1391,157,3555,1
+2025-04-11,Marketplace B,Rolled Oats,1602,180,3692,1
+2025-04-12,Marketplace B,Rolled Oats,1243,140,2832,1
+2025-04-13,Marketplace B,Rolled Oats,1473,166,3456,1
+2025-04-14,Marketplace B,Rolled Oats,1379,155,3123,1
+2025-04-15,Marketplace B,Rolled Oats,1405,158,3039,1
+2025-04-16,Marketplace B,Rolled Oats,1512,170,3709,1
+2025-04-17,Marketplace B,Rolled Oats,1445,163,2873,1
+2025-04-18,Marketplace B,Rolled Oats,1544,174,3650,1
+2025-04-19,Marketplace B,Rolled Oats,1439,162,3270,1
+2025-04-20,Marketplace B,Rolled Oats,1440,162,3478,1
+2025-04-21,Marketplace B,Rolled Oats,1458,164,3623,1
+2025-04-22,Marketplace B,Rolled Oats,1555,175,3787,1
+2025-04-23,Marketplace B,Rolled Oats,1392,157,3303,1
+2025-04-24,Marketplace B,Rolled Oats,1423,160,3813,1
+2025-04-25,Marketplace B,Rolled Oats,1402,158,3162,1
+2025-04-26,Marketplace B,Rolled Oats,1409,159,2960,1
+2025-04-27,Marketplace B,Rolled Oats,1344,151,3118,1
+2025-04-28,Marketplace B,Rolled Oats,1422,160,3607,1
+2025-04-29,Marketplace B,Rolled Oats,3628,409,6569,1
+2025-04-30,Marketplace B,Rolled Oats,3829,432,6899,1
+2025-05-01,Marketplace B,Rolled Oats,3633,410,5805,1
+2025-05-02,Marketplace B,Rolled Oats,1398,157,3702,1
+2025-05-03,Marketplace B,Rolled Oats,1569,177,4326,1
+2025-05-04,Marketplace B,Rolled Oats,1301,146,2959,1
+2025-05-05,Marketplace B,Rolled Oats,1488,168,4062,1
+2025-05-06,Marketplace B,Rolled Oats,1344,151,3346,1
+2025-05-07,Marketplace B,Rolled Oats,1435,162,3388,1
+2025-05-08,Marketplace B,Rolled Oats,1333,150,3352,1
+2025-05-09,Marketplace B,Rolled Oats,1317,148,3345,1
+2025-05-10,Marketplace B,Rolled Oats,1400,158,2695,1
+2025-05-11,Marketplace B,Rolled Oats,1596,180,3840,1
+2025-05-12,Marketplace B,Rolled Oats,1476,166,3597,1
+2025-05-13,Marketplace B,Rolled Oats,1522,171,3386,1
+2025-05-14,Marketplace B,Rolled Oats,1418,160,3441,1
+2025-05-15,Marketplace B,Rolled Oats,1448,163,3322,1
+2025-05-16,Marketplace B,Rolled Oats,1382,156,3038,1
+2025-05-17,Marketplace B,Rolled Oats,1397,157,3290,1
+2025-05-18,Marketplace B,Rolled Oats,1419,160,2729,1
+2025-05-19,Marketplace B,Rolled Oats,3143,355,5471,1
+2025-05-20,Marketplace B,Rolled Oats,3035,342,5446,1
+2025-05-21,Marketplace B,Rolled Oats,2851,322,5198,1
+2025-05-22,Marketplace B,Rolled Oats,1432,161,3591,1
+2025-05-23,Marketplace B,Rolled Oats,1373,155,3131,1
+2025-05-24,Marketplace B,Rolled Oats,1492,168,3355,1
+2025-05-25,Marketplace B,Rolled Oats,1469,166,2898,1
+2025-05-26,Marketplace B,Rolled Oats,1468,165,2904,1
+2025-05-27,Marketplace B,Rolled Oats,1507,170,3321,1
+2025-05-28,Marketplace B,Rolled Oats,1495,168,3868,1
+2025-05-29,Marketplace B,Rolled Oats,1571,177,3723,1
+2025-05-30,Marketplace B,Rolled Oats,1385,156,3718,1
+2025-05-31,Marketplace B,Rolled Oats,1511,170,3857,1
+2025-06-01,Marketplace B,Rolled Oats,1434,162,3070,1
+2025-06-02,Marketplace B,Rolled Oats,1527,172,3419,1
+2025-06-03,Marketplace B,Rolled Oats,1407,158,2987,1
+2025-06-04,Marketplace B,Rolled Oats,1310,148,2672,1
+2025-06-05,Marketplace B,Rolled Oats,1414,159,3438,1
+2025-06-06,Marketplace B,Rolled Oats,1396,157,3530,1
+2025-06-07,Marketplace B,Rolled Oats,1358,153,2942,1
+2025-06-08,Marketplace B,Rolled Oats,1418,160,3712,1
+2025-06-09,Marketplace B,Rolled Oats,1546,174,3987,1
+2025-06-10,Marketplace B,Rolled Oats,1421,160,3190,1
+2025-06-11,Marketplace B,Rolled Oats,1507,170,3700,1
+2025-06-12,Marketplace B,Rolled Oats,1565,176,3372,1
+2025-06-13,Marketplace B,Rolled Oats,1536,173,3658,1
+2025-06-14,Marketplace B,Rolled Oats,1489,168,3721,1
+2025-06-15,Marketplace B,Rolled Oats,1527,172,2979,1
+2025-06-16,Marketplace B,Rolled Oats,1414,159,3842,1
+2025-06-17,Marketplace B,Rolled Oats,1340,151,2662,1
+2025-06-18,Marketplace B,Rolled Oats,1322,149,3174,1
+2025-06-19,Marketplace B,Rolled Oats,1528,172,3465,1
+2025-06-20,Marketplace B,Rolled Oats,1564,176,4041,1
+2025-06-21,Marketplace B,Rolled Oats,1424,160,3103,1
+2025-06-22,Marketplace B,Rolled Oats,1452,164,3293,1
+2025-06-23,Marketplace B,Rolled Oats,1255,141,3896,1
+2025-06-24,Marketplace B,Rolled Oats,1510,170,4195,1
+2025-06-25,Marketplace B,Rolled Oats,1440,162,3723,1
+2025-06-26,Marketplace B,Rolled Oats,1293,146,2870,1
+2025-06-27,Marketplace B,Rolled Oats,1491,168,3675,1
+2025-06-28,Marketplace B,Rolled Oats,1500,169,3000,1
+2025-06-29,Marketplace B,Rolled Oats,1520,171,3344,1
+2025-04-01,Marketplace B,Peanut Butter,2373,172,10379,1
+2025-04-02,Marketplace B,Peanut Butter,2387,173,11797,1
+2025-04-03,Marketplace B,Peanut Butter,2144,155,8665,1
+2025-04-04,Marketplace B,Peanut Butter,2308,167,9014,1
+2025-04-05,Marketplace B,Peanut Butter,2268,164,9259,1
+2025-04-06,Marketplace B,Peanut Butter,2466,179,10176,1
+2025-04-07,Marketplace B,Peanut Butter,2108,153,9464,1
+2025-04-08,Marketplace B,Peanut Butter,2335,169,11927,1
+2025-04-09,Marketplace B,Peanut Butter,2253,163,8836,1
+2025-04-10,Marketplace B,Peanut Butter,2546,184,10589,1
+2025-04-11,Marketplace B,Peanut Butter,1967,142,8392,1
+2025-04-12,Marketplace B,Peanut Butter,2502,181,10978,1
+2025-04-13,Marketplace B,Peanut Butter,4627,336,13961,1
+2025-04-14,Marketplace B,Peanut Butter,4827,350,16679,1
+2025-04-15,Marketplace B,Peanut Butter,4267,309,13418,1
+2025-04-16,Marketplace B,Peanut Butter,2097,152,8132,1
+2025-04-17,Marketplace B,Peanut Butter,2239,162,11169,1
+2025-04-18,Marketplace B,Peanut Butter,2282,165,11124,1
+2025-04-19,Marketplace B,Peanut Butter,1944,141,8303,1
+2025-04-20,Marketplace B,Peanut Butter,2183,158,8515,1
+2025-04-21,Marketplace B,Peanut Butter,2210,160,9606,1
+2025-04-22,Marketplace B,Peanut Butter,2249,163,10315,1
+2025-04-23,Marketplace B,Peanut Butter,2362,171,11680,1
+2025-04-24,Marketplace B,Peanut Butter,2312,167,11527,1
+2025-04-25,Marketplace B,Peanut Butter,2235,162,9308,1
+2025-04-26,Marketplace B,Peanut Butter,2105,152,9098,1
+2025-04-27,Marketplace B,Peanut Butter,2053,149,8636,1
+2025-04-28,Marketplace B,Peanut Butter,2283,165,9851,1
+2025-04-29,Marketplace B,Peanut Butter,2467,179,10106,1
+2025-04-30,Marketplace B,Peanut Butter,2272,164,9395,1
+2025-05-01,Marketplace B,Peanut Butter,2395,173,10113,1
+2025-05-02,Marketplace B,Peanut Butter,2118,153,9188,1
+2025-05-03,Marketplace B,Peanut Butter,2395,173,8429,1
+2025-05-04,Marketplace B,Peanut Butter,2243,162,9242,1
+2025-05-05,Marketplace B,Peanut Butter,2286,166,10523,1
+2025-05-06,Marketplace B,Peanut Butter,2361,171,10579,1
+2025-05-07,Marketplace B,Peanut Butter,2374,172,10890,1
+2025-05-08,Marketplace B,Peanut Butter,2307,167,10632,1
+2025-05-09,Marketplace B,Peanut Butter,2324,168,10504,1
+2025-05-10,Marketplace B,Peanut Butter,2316,168,10973,1
+2025-05-11,Marketplace B,Peanut Butter,2177,158,9369,1
+2025-05-12,Marketplace B,Peanut Butter,2231,162,8421,1
+2025-05-13,Marketplace B,Peanut Butter,2274,165,10968,1
+2025-05-14,Marketplace B,Peanut Butter,2492,180,11069,1
+2025-05-15,Marketplace B,Peanut Butter,2113,153,7531,1
+2025-05-16,Marketplace B,Peanut Butter,2285,165,10632,1
+2025-05-17,Marketplace B,Peanut Butter,2406,174,11131,1
+2025-05-18,Marketplace B,Peanut Butter,2364,171,8836,1
+2025-05-19,Marketplace B,Peanut Butter,2148,155,9610,1
+2025-05-20,Marketplace B,Peanut Butter,2103,152,8983,1
+2025-05-21,Marketplace B,Peanut Butter,2200,159,9778,1
+2025-05-22,Marketplace B,Peanut Butter,2312,167,9356,1
+2025-05-23,Marketplace B,Peanut Butter,2381,172,11911,1
+2025-05-24,Marketplace B,Peanut Butter,2244,162,8720,1
+2025-05-25,Marketplace B,Peanut Butter,2288,166,8786,1
+2025-05-26,Marketplace B,Peanut Butter,2219,161,9097,1
+2025-05-27,Marketplace B,Peanut Butter,2160,156,9206,1
+2025-05-28,Marketplace B,Peanut Butter,2435,176,9833,1
+2025-05-29,Marketplace B,Peanut Butter,2507,182,12307,1
+2025-05-30,Marketplace B,Peanut Butter,2252,163,8670,1
+2025-05-31,Marketplace B,Peanut Butter,2162,157,11381,1
+2025-06-01,Marketplace B,Peanut Butter,2359,171,8670,1
+2025-06-02,Marketplace B,Peanut Butter,2075,150,9278,1
+2025-06-03,Marketplace B,Peanut Butter,2093,152,10510,1
+2025-06-04,Marketplace B,Peanut Butter,2292,166,12076,1
+2025-06-05,Marketplace B,Peanut Butter,2516,182,10551,1
+2025-06-06,Marketplace B,Peanut Butter,2220,161,8116,1
+2025-06-07,Marketplace B,Peanut Butter,2280,165,9086,1
+2025-06-08,Marketplace B,Peanut Butter,2479,180,10089,1
+2025-06-09,Marketplace B,Peanut Butter,2114,153,9668,1
+2025-06-10,Marketplace B,Peanut Butter,3792,275,12134,1
+2025-06-11,Marketplace B,Peanut Butter,4711,342,15953,1
+2025-06-12,Marketplace B,Peanut Butter,4427,321,12918,1
+2025-06-13,Marketplace B,Peanut Butter,2219,161,10289,1
+2025-06-14,Marketplace B,Peanut Butter,2342,170,12588,1
+2025-06-15,Marketplace B,Peanut Butter,2394,173,11065,1
+2025-06-16,Marketplace B,Peanut Butter,2237,162,10745,1
+2025-06-17,Marketplace B,Peanut Butter,2611,189,11461,1
+2025-06-18,Marketplace B,Peanut Butter,2052,149,8578,1
+2025-06-19,Marketplace B,Peanut Butter,2489,180,11289,1
+2025-06-20,Marketplace B,Peanut Butter,2325,168,10631,1
+2025-06-21,Marketplace B,Peanut Butter,2298,166,7120,1
+2025-06-22,Marketplace B,Peanut Butter,2308,167,9176,1
+2025-06-23,Marketplace B,Peanut Butter,2187,158,11380,1
+2025-06-24,Marketplace B,Peanut Butter,2247,163,10259,1
+2025-06-25,Marketplace B,Peanut Butter,2206,160,9710,1
+2025-06-26,Marketplace B,Peanut Butter,2079,150,8626,1
+2025-06-27,Marketplace B,Peanut Butter,2352,170,9773,1
+2025-06-28,Marketplace B,Peanut Butter,2093,152,8898,1
+2025-06-29,Marketplace B,Peanut Butter,2142,155,6294,1
+2025-04-01,Marketplace B,Green Tea,2486,156,12753,1
+2025-04-02,Marketplace B,Green Tea,2287,144,10788,1
+2025-04-03,Marketplace B,Green Tea,2498,157,12200,1
+2025-04-04,Marketplace B,Green Tea,2219,140,11043,1
+2025-04-05,Marketplace B,Green Tea,2418,152,10301,1
+2025-04-06,Marketplace B,Green Tea,2077,131,9442,1
+2025-04-07,Marketplace B,Green Tea,2423,152,10967,1
+2025-04-08,Marketplace B,Green Tea,2098,132,10800,1
+2025-04-09,Marketplace B,Green Tea,2306,145,10558,1
+2025-04-10,Marketplace B,Green Tea,2360,148,10009,1
+2025-04-11,Marketplace B,Green Tea,2081,131,9978,1
+2025-04-12,Marketplace B,Green Tea,2323,146,10320,1
+2025-04-13,Marketplace B,Green Tea,2242,141,11277,1
+2025-04-14,Marketplace B,Green Tea,2321,146,12213,1
+2025-04-15,Marketplace B,Green Tea,2439,153,12410,1
+2025-04-16,Marketplace B,Green Tea,2305,145,9867,1
+2025-04-17,Marketplace B,Green Tea,2477,156,12502,1
+2025-04-18,Marketplace B,Green Tea,2192,138,9279,1
+2025-04-19,Marketplace B,Green Tea,2173,137,9713,1
+2025-04-20,Marketplace B,Green Tea,2435,153,12363,1
+2025-04-21,Marketplace B,Green Tea,2161,136,10245,1
+2025-04-22,Marketplace B,Green Tea,5410,341,19934,1
+2025-04-23,Marketplace B,Green Tea,5026,317,17653,1
+2025-04-24,Marketplace B,Green Tea,5274,332,16979,1
+2025-04-25,Marketplace B,Green Tea,2358,148,12167,1
+2025-04-26,Marketplace B,Green Tea,2201,138,10301,1
+2025-04-27,Marketplace B,Green Tea,2208,139,11564,1
+2025-04-28,Marketplace B,Green Tea,2103,132,7615,1
+2025-04-29,Marketplace B,Green Tea,2413,152,11081,1
+2025-04-30,Marketplace B,Green Tea,2178,137,9167,1
+2025-05-01,Marketplace B,Green Tea,2169,136,9901,1
+2025-05-02,Marketplace B,Green Tea,2289,144,9997,1
+2025-05-03,Marketplace B,Green Tea,2249,141,12414,1
+2025-05-04,Marketplace B,Green Tea,2185,137,10694,1
+2025-05-05,Marketplace B,Green Tea,2341,147,10724,1
+2025-05-06,Marketplace B,Green Tea,2308,145,11619,1
+2025-05-07,Marketplace B,Green Tea,2201,138,7673,1
+2025-05-08,Marketplace B,Green Tea,2226,140,11692,1
+2025-05-09,Marketplace B,Green Tea,2466,155,9064,1
+2025-05-10,Marketplace B,Green Tea,2307,145,10816,1
+2025-05-11,Marketplace B,Green Tea,2221,140,12260,1
+2025-05-12,Marketplace B,Green Tea,2278,143,9329,1
+2025-05-13,Marketplace B,Green Tea,2366,149,9957,1
+2025-05-14,Marketplace B,Green Tea,2552,161,9167,1
+2025-05-15,Marketplace B,Green Tea,2131,134,8020,1
+2025-05-16,Marketplace B,Green Tea,2351,148,11149,1
+2025-05-17,Marketplace B,Green Tea,2216,139,10410,1
+2025-05-18,Marketplace B,Green Tea,2334,147,10286,1
+2025-05-19,Marketplace B,Green Tea,2217,139,10611,1
+2025-05-20,Marketplace B,Green Tea,2193,138,9669,1
+2025-05-21,Marketplace B,Green Tea,2190,138,9218,1
+2025-05-22,Marketplace B,Green Tea,2225,140,9870,1
+2025-05-23,Marketplace B,Green Tea,2332,147,9498,1
+2025-05-24,Marketplace B,Green Tea,2554,161,9074,1
+2025-05-25,Marketplace B,Green Tea,2156,136,9710,1
+2025-05-26,Marketplace B,Green Tea,2183,137,10503,1
+2025-05-27,Marketplace B,Green Tea,2232,140,11538,1
+2025-05-28,Marketplace B,Green Tea,2504,158,12310,1
+2025-05-29,Marketplace B,Green Tea,2497,157,11203,1
+2025-05-30,Marketplace B,Green Tea,2490,157,0,0
+2025-05-31,Marketplace B,Green Tea,3819,241,0,0
+2025-06-01,Marketplace B,Green Tea,3701,233,0,0
+2025-06-02,Marketplace B,Green Tea,3439,217,0,0
+2025-06-03,Marketplace B,Green Tea,2306,145,0,0
+2025-06-04,Marketplace B,Green Tea,2339,147,0,0
+2025-06-05,Marketplace B,Green Tea,2236,141,0,0
+2025-06-06,Marketplace B,Green Tea,2210,139,0,0
+2025-06-07,Marketplace B,Green Tea,2135,134,0,0
+2025-06-08,Marketplace B,Green Tea,2353,148,0,0
+2025-06-09,Marketplace B,Green Tea,2279,143,11196,1
+2025-06-10,Marketplace B,Green Tea,2421,152,10770,1
+2025-06-11,Marketplace B,Green Tea,2209,139,9463,1
+2025-06-12,Marketplace B,Green Tea,2215,139,10953,1
+2025-06-13,Marketplace B,Green Tea,2457,155,12097,1
+2025-06-14,Marketplace B,Green Tea,2308,145,10510,1
+2025-06-15,Marketplace B,Green Tea,2084,131,11351,1
+2025-06-16,Marketplace B,Green Tea,2195,138,10719,1
+2025-06-17,Marketplace B,Green Tea,2156,136,8195,1
+2025-06-18,Marketplace B,Green Tea,2268,143,12138,1
+2025-06-19,Marketplace B,Green Tea,2036,128,9566,1
+2025-06-20,Marketplace B,Green Tea,2386,150,12845,1
+2025-06-21,Marketplace B,Green Tea,2385,150,9989,1
+2025-06-22,Marketplace B,Green Tea,2281,143,9631,1
+2025-06-23,Marketplace B,Green Tea,2282,144,10115,1
+2025-06-24,Marketplace B,Green Tea,2282,144,10949,1
+2025-06-25,Marketplace B,Green Tea,2227,140,11089,1
+2025-06-26,Marketplace B,Green Tea,2443,154,10500,1
+2025-06-27,Marketplace B,Green Tea,2158,136,13452,1
+2025-06-28,Marketplace B,Green Tea,2620,165,11024,1
+2025-06-29,Marketplace B,Green Tea,2149,135,9563,1
+2025-04-01,Marketplace B,Trail Mix,719,48,2093,1
+2025-04-02,Marketplace B,Trail Mix,709,48,2220,1
+2025-04-03,Marketplace B,Trail Mix,798,54,2609,1
+2025-04-04,Marketplace B,Trail Mix,650,44,1934,1
+2025-04-05,Marketplace B,Trail Mix,678,46,1943,1
+2025-04-06,Marketplace B,Trail Mix,705,47,2229,1
+2025-04-07,Marketplace B,Trail Mix,711,48,1798,1
+2025-04-08,Marketplace B,Trail Mix,747,50,2507,1
+2025-04-09,Marketplace B,Trail Mix,707,48,1874,1
+2025-04-10,Marketplace B,Trail Mix,716,48,2216,1
+2025-04-11,Marketplace B,Trail Mix,722,49,2165,1
+2025-04-12,Marketplace B,Trail Mix,690,46,2219,1
+2025-04-13,Marketplace B,Trail Mix,712,48,2051,1
+2025-04-14,Marketplace B,Trail Mix,654,44,2075,1
+2025-04-15,Marketplace B,Trail Mix,664,45,1694,1
+2025-04-16,Marketplace B,Trail Mix,703,47,2440,1
+2025-04-17,Marketplace B,Trail Mix,687,46,2215,1
+2025-04-18,Marketplace B,Trail Mix,728,49,2432,1
+2025-04-19,Marketplace B,Trail Mix,1814,123,3353,1
+2025-04-20,Marketplace B,Trail Mix,2960,201,4696,1
+2025-04-21,Marketplace B,Trail Mix,3079,209,4501,1
+2025-04-22,Marketplace B,Trail Mix,1012,68,2796,1
+2025-04-23,Marketplace B,Trail Mix,655,44,1784,1
+2025-04-24,Marketplace B,Trail Mix,689,46,2086,1
+2025-04-25,Marketplace B,Trail Mix,778,52,1756,1
+2025-04-26,Marketplace B,Trail Mix,684,46,2316,1
+2025-04-27,Marketplace B,Trail Mix,778,52,2081,1
+2025-04-28,Marketplace B,Trail Mix,745,50,2470,1
+2025-04-29,Marketplace B,Trail Mix,707,48,2453,1
+2025-04-30,Marketplace B,Trail Mix,720,48,2349,1
+2025-05-01,Marketplace B,Trail Mix,727,49,1966,1
+2025-05-02,Marketplace B,Trail Mix,685,46,2157,1
+2025-05-03,Marketplace B,Trail Mix,764,51,2499,1
+2025-05-04,Marketplace B,Trail Mix,722,49,2375,1
+2025-05-05,Marketplace B,Trail Mix,703,47,2235,1
+2025-05-06,Marketplace B,Trail Mix,677,46,2085,1
+2025-05-07,Marketplace B,Trail Mix,726,49,2149,1
+2025-05-08,Marketplace B,Trail Mix,727,49,2161,1
+2025-05-09,Marketplace B,Trail Mix,738,50,2293,1
+2025-05-10,Marketplace B,Trail Mix,799,54,2420,1
+2025-05-11,Marketplace B,Trail Mix,730,49,2161,1
+2025-05-12,Marketplace B,Trail Mix,677,46,1994,1
+2025-05-13,Marketplace B,Trail Mix,676,45,2074,1
+2025-05-14,Marketplace B,Trail Mix,651,44,1872,1
+2025-05-15,Marketplace B,Trail Mix,663,45,2211,1
+2025-05-16,Marketplace B,Trail Mix,649,44,1994,1
+2025-05-17,Marketplace B,Trail Mix,744,50,2537,1
+2025-05-18,Marketplace B,Trail Mix,611,41,1732,1
+2025-05-19,Marketplace B,Trail Mix,763,51,2125,1
+2025-05-20,Marketplace B,Trail Mix,677,46,1956,1
+2025-05-21,Marketplace B,Trail Mix,646,43,1950,1
+2025-05-22,Marketplace B,Trail Mix,668,45,2040,1
+2025-05-23,Marketplace B,Trail Mix,701,47,2349,1
+2025-05-24,Marketplace B,Trail Mix,705,47,1710,1
+2025-05-25,Marketplace B,Trail Mix,682,46,2133,1
+2025-05-26,Marketplace B,Trail Mix,747,50,1908,1
+2025-05-27,Marketplace B,Trail Mix,648,44,1796,1
+2025-05-28,Marketplace B,Trail Mix,664,45,1988,1
+2025-05-29,Marketplace B,Trail Mix,733,49,2247,1
+2025-05-30,Marketplace B,Trail Mix,648,44,2239,1
+2025-05-31,Marketplace B,Trail Mix,670,45,2000,1
+2025-06-01,Marketplace B,Trail Mix,725,49,2483,1
+2025-06-02,Marketplace B,Trail Mix,728,49,2362,1
+2025-06-03,Marketplace B,Trail Mix,728,49,2180,1
+2025-06-04,Marketplace B,Trail Mix,731,49,2437,1
+2025-06-05,Marketplace B,Trail Mix,702,47,2051,1
+2025-06-06,Marketplace B,Trail Mix,712,48,2296,1
+2025-06-07,Marketplace B,Trail Mix,709,48,2576,1
+2025-06-08,Marketplace B,Trail Mix,701,47,2293,1
+2025-06-09,Marketplace B,Trail Mix,742,50,2258,1
+2025-06-10,Marketplace B,Trail Mix,705,47,2012,1
+2025-06-11,Marketplace B,Trail Mix,740,50,2199,1
+2025-06-12,Marketplace B,Trail Mix,704,47,2019,1
+2025-06-13,Marketplace B,Trail Mix,742,50,2671,1
+2025-06-14,Marketplace B,Trail Mix,606,41,2010,1
+2025-06-15,Marketplace B,Trail Mix,788,53,2451,1
+2025-06-16,Marketplace B,Trail Mix,667,45,2136,1
+2025-06-17,Marketplace B,Trail Mix,690,46,2525,1
+2025-06-18,Marketplace B,Trail Mix,684,46,2049,1
+2025-06-19,Marketplace B,Trail Mix,783,53,2325,1
+2025-06-20,Marketplace B,Trail Mix,644,43,2277,1
+2025-06-21,Marketplace B,Trail Mix,690,46,2270,1
+2025-06-22,Marketplace B,Trail Mix,693,47,1912,1
+2025-06-23,Marketplace B,Trail Mix,803,54,2617,1
+2025-06-24,Marketplace B,Trail Mix,762,51,2338,1
+2025-06-25,Marketplace B,Trail Mix,667,45,2000,1
+2025-06-26,Marketplace B,Trail Mix,692,47,2048,1
+2025-06-27,Marketplace B,Trail Mix,710,48,2077,1
+2025-06-28,Marketplace B,Trail Mix,671,45,2091,1
+2025-06-29,Marketplace B,Trail Mix,764,51,2541,1
+2025-04-01,Marketplace B,Protein Bar,1848,117,7848,1
+2025-04-02,Marketplace B,Protein Bar,1985,126,8855,1
+2025-04-03,Marketplace B,Protein Bar,1876,119,9580,1
+2025-04-04,Marketplace B,Protein Bar,1840,117,9323,1
+2025-04-05,Marketplace B,Protein Bar,2043,130,8970,1
+2025-04-06,Marketplace B,Protein Bar,1940,123,8555,1
+2025-04-07,Marketplace B,Protein Bar,1912,122,8406,1
+2025-04-08,Marketplace B,Protein Bar,1943,124,8328,1
+2025-04-09,Marketplace B,Protein Bar,1735,110,8641,1
+2025-04-10,Marketplace B,Protein Bar,1847,117,8345,1
+2025-04-11,Marketplace B,Protein Bar,2079,132,8980,1
+2025-04-12,Marketplace B,Protein Bar,1963,125,8474,1
+2025-04-13,Marketplace B,Protein Bar,2064,131,10427,1
+2025-04-14,Marketplace B,Protein Bar,1780,113,6005,1
+2025-04-15,Marketplace B,Protein Bar,1836,117,8203,1
+2025-04-16,Marketplace B,Protein Bar,1973,125,9412,1
+2025-04-17,Marketplace B,Protein Bar,1980,126,8600,1
+2025-04-18,Marketplace B,Protein Bar,1657,105,6974,1
+2025-04-19,Marketplace B,Protein Bar,1886,120,9230,1
+2025-04-20,Marketplace B,Protein Bar,1851,118,8825,1
+2025-04-21,Marketplace B,Protein Bar,1809,115,10049,1
+2025-04-22,Marketplace B,Protein Bar,4255,271,12701,1
+2025-04-23,Marketplace B,Protein Bar,3932,250,13652,1
+2025-04-24,Marketplace B,Protein Bar,4234,270,12158,1
+2025-04-25,Marketplace B,Protein Bar,1932,123,10087,1
+2025-04-26,Marketplace B,Protein Bar,1798,114,9213,1
+2025-04-27,Marketplace B,Protein Bar,1862,118,9221,1
+2025-04-28,Marketplace B,Protein Bar,1593,101,8198,1
+2025-04-29,Marketplace B,Protein Bar,1908,121,9533,1
+2025-04-30,Marketplace B,Protein Bar,1851,118,9028,1
+2025-05-01,Marketplace B,Protein Bar,1660,105,7754,1
+2025-05-02,Marketplace B,Protein Bar,1658,105,8448,1
+2025-05-03,Marketplace B,Protein Bar,1835,117,9043,1
+2025-05-04,Marketplace B,Protein Bar,2085,133,9429,1
+2025-05-05,Marketplace B,Protein Bar,4566,291,13967,1
+2025-05-06,Marketplace B,Protein Bar,4209,268,13789,1
+2025-05-07,Marketplace B,Protein Bar,4437,283,15921,1
+2025-05-08,Marketplace B,Protein Bar,1617,103,7612,1
+2025-05-09,Marketplace B,Protein Bar,1777,113,8211,1
+2025-05-10,Marketplace B,Protein Bar,1757,112,7209,1
+2025-05-11,Marketplace B,Protein Bar,1860,118,9387,1
+2025-05-12,Marketplace B,Protein Bar,1979,126,9499,1
+2025-05-13,Marketplace B,Protein Bar,1815,115,8654,1
+2025-05-14,Marketplace B,Protein Bar,2068,131,9862,1
+2025-05-15,Marketplace B,Protein Bar,1842,117,9095,1
+2025-05-16,Marketplace B,Protein Bar,1879,119,7404,1
+2025-05-17,Marketplace B,Protein Bar,1830,116,7816,1
+2025-05-18,Marketplace B,Protein Bar,1734,110,7912,1
+2025-05-19,Marketplace B,Protein Bar,1775,113,8958,1
+2025-05-20,Marketplace B,Protein Bar,1800,114,8802,1
+2025-05-21,Marketplace B,Protein Bar,2018,128,10283,1
+2025-05-22,Marketplace B,Protein Bar,1833,116,8878,1
+2025-05-23,Marketplace B,Protein Bar,1690,107,8389,1
+2025-05-24,Marketplace B,Protein Bar,1886,120,8238,1
+2025-05-25,Marketplace B,Protein Bar,1888,120,8387,1
+2025-05-26,Marketplace B,Protein Bar,1731,110,7936,1
+2025-05-27,Marketplace B,Protein Bar,1899,121,8668,1
+2025-05-28,Marketplace B,Protein Bar,1876,119,9356,1
+2025-05-29,Marketplace B,Protein Bar,1708,109,8013,1
+2025-05-30,Marketplace B,Protein Bar,1957,124,9195,1
+2025-05-31,Marketplace B,Protein Bar,1699,108,7912,1
+2025-06-01,Marketplace B,Protein Bar,1759,112,9376,1
+2025-06-02,Marketplace B,Protein Bar,1926,122,8618,1
+2025-06-03,Marketplace B,Protein Bar,1680,107,8358,1
+2025-06-04,Marketplace B,Protein Bar,1567,100,6960,1
+2025-06-05,Marketplace B,Protein Bar,1784,113,8630,1
+2025-06-06,Marketplace B,Protein Bar,1871,119,9064,1
+2025-06-07,Marketplace B,Protein Bar,1856,118,8515,1
+2025-06-08,Marketplace B,Protein Bar,1805,115,7620,1
+2025-06-09,Marketplace B,Protein Bar,1705,108,8246,1
+2025-06-10,Marketplace B,Protein Bar,1977,126,9440,1
+2025-06-11,Marketplace B,Protein Bar,1959,125,8952,1
+2025-06-12,Marketplace B,Protein Bar,1876,119,8658,1
+2025-06-13,Marketplace B,Protein Bar,1910,121,8675,1
+2025-06-14,Marketplace B,Protein Bar,1656,105,9498,1
+2025-06-15,Marketplace B,Protein Bar,1933,123,8659,1
+2025-06-16,Marketplace B,Protein Bar,2009,128,7996,1
+2025-06-17,Marketplace B,Protein Bar,1949,124,7680,1
+2025-06-18,Marketplace B,Protein Bar,1959,125,9789,1
+2025-06-19,Marketplace B,Protein Bar,1886,120,7299,1
+2025-06-20,Marketplace B,Protein Bar,1880,119,9274,1
+2025-06-21,Marketplace B,Protein Bar,1616,103,7178,1
+2025-06-22,Marketplace B,Protein Bar,1801,114,8580,1
+2025-06-23,Marketplace B,Protein Bar,1885,120,8800,1
+2025-06-24,Marketplace B,Protein Bar,1755,112,8896,1
+2025-06-25,Marketplace B,Protein Bar,1694,108,7533,1
+2025-06-26,Marketplace B,Protein Bar,1817,115,8386,1
+2025-06-27,Marketplace B,Protein Bar,1761,112,7504,1
+2025-06-28,Marketplace B,Protein Bar,1996,127,7357,1
+2025-06-29,Marketplace B,Protein Bar,1819,116,9503,1
+2025-04-01,Marketplace B,Sesame Oil,2121,231,5220,1
+2025-04-02,Marketplace B,Sesame Oil,1963,214,5340,1
+2025-04-03,Marketplace B,Sesame Oil,2276,248,4940,1
+2025-04-04,Marketplace B,Sesame Oil,1932,210,4294,1
+2025-04-05,Marketplace B,Sesame Oil,2197,240,5014,1
+2025-04-06,Marketplace B,Sesame Oil,2228,243,4106,1
+2025-04-07,Marketplace B,Sesame Oil,1920,209,4396,1
+2025-04-08,Marketplace B,Sesame Oil,2165,236,5416,1
+2025-04-09,Marketplace B,Sesame Oil,1978,215,5780,1
+2025-04-10,Marketplace B,Sesame Oil,2147,234,4244,1
+2025-04-11,Marketplace B,Sesame Oil,1843,201,4608,1
+2025-04-12,Marketplace B,Sesame Oil,2307,252,6173,1
+2025-04-13,Marketplace B,Sesame Oil,2176,237,4459,1
+2025-04-14,Marketplace B,Sesame Oil,2099,229,4749,1
+2025-04-15,Marketplace B,Sesame Oil,2049,223,5396,1
+2025-04-16,Marketplace B,Sesame Oil,2276,248,4933,1
+2025-04-17,Marketplace B,Sesame Oil,2155,235,4833,1
+2025-04-18,Marketplace B,Sesame Oil,4495,490,7548,1
+2025-04-19,Marketplace B,Sesame Oil,4291,468,8122,1
+2025-04-20,Marketplace B,Sesame Oil,4313,471,7535,1
+2025-04-21,Marketplace B,Sesame Oil,2085,227,4617,1
+2025-04-22,Marketplace B,Sesame Oil,1995,217,4944,1
+2025-04-23,Marketplace B,Sesame Oil,2126,232,4467,1
+2025-04-24,Marketplace B,Sesame Oil,2320,253,4665,1
+2025-04-25,Marketplace B,Sesame Oil,2167,236,4861,1
+2025-04-26,Marketplace B,Sesame Oil,2204,240,5007,1
+2025-04-27,Marketplace B,Sesame Oil,2163,236,5076,1
+2025-04-28,Marketplace B,Sesame Oil,2393,261,5654,1
+2025-04-29,Marketplace B,Sesame Oil,2045,223,4486,1
+2025-04-30,Marketplace B,Sesame Oil,1879,205,3521,1
+2025-05-01,Marketplace B,Sesame Oil,1740,189,3298,1
+2025-05-02,Marketplace B,Sesame Oil,2045,223,4548,1
+2025-05-03,Marketplace B,Sesame Oil,2143,234,5330,1
+2025-05-04,Marketplace B,Sesame Oil,2239,244,4687,1
+2025-05-05,Marketplace B,Sesame Oil,1928,210,4191,1
+2025-05-06,Marketplace B,Sesame Oil,2040,222,4998,1
+2025-05-07,Marketplace B,Sesame Oil,2295,250,4611,1
+2025-05-08,Marketplace B,Sesame Oil,1910,208,4715,1
+2025-05-09,Marketplace B,Sesame Oil,1991,217,4362,1
+2025-05-10,Marketplace B,Sesame Oil,2066,225,4506,1
+2025-05-11,Marketplace B,Sesame Oil,1975,215,4832,1
+2025-05-12,Marketplace B,Sesame Oil,2100,229,4529,1
+2025-05-13,Marketplace B,Sesame Oil,1863,203,4709,1
+2025-05-14,Marketplace B,Sesame Oil,2013,219,4129,1
+2025-05-15,Marketplace B,Sesame Oil,2022,220,4256,1
+2025-05-16,Marketplace B,Sesame Oil,2219,242,4852,1
+2025-05-17,Marketplace B,Sesame Oil,2159,235,5328,1
+2025-05-18,Marketplace B,Sesame Oil,2166,236,4496,1
+2025-05-19,Marketplace B,Sesame Oil,1960,214,4630,1
+2025-05-20,Marketplace B,Sesame Oil,2249,245,5380,1
+2025-05-21,Marketplace B,Sesame Oil,2068,225,5281,1
+2025-05-22,Marketplace B,Sesame Oil,2252,245,4875,1
+2025-05-23,Marketplace B,Sesame Oil,4252,464,7382,1
+2025-05-24,Marketplace B,Sesame Oil,4371,477,7826,1
+2025-05-25,Marketplace B,Sesame Oil,4505,492,8711,1
+2025-05-26,Marketplace B,Sesame Oil,2262,247,5191,1
+2025-05-27,Marketplace B,Sesame Oil,1952,213,4683,1
+2025-05-28,Marketplace B,Sesame Oil,2077,226,4851,1
+2025-05-29,Marketplace B,Sesame Oil,2025,221,3097,1
+2025-05-30,Marketplace B,Sesame Oil,2196,239,5079,1
+2025-05-31,Marketplace B,Sesame Oil,2065,225,4651,1
+2025-06-01,Marketplace B,Sesame Oil,2290,250,4606,1
+2025-06-02,Marketplace B,Sesame Oil,1966,214,4080,1
+2025-06-03,Marketplace B,Sesame Oil,2353,256,5248,1
+2025-06-04,Marketplace B,Sesame Oil,2087,227,4789,1
+2025-06-05,Marketplace B,Sesame Oil,1933,211,4362,1
+2025-06-06,Marketplace B,Sesame Oil,2177,237,4692,1
+2025-06-07,Marketplace B,Sesame Oil,2075,226,4734,1
+2025-06-08,Marketplace B,Sesame Oil,1974,215,4899,1
+2025-06-09,Marketplace B,Sesame Oil,2253,246,5050,1
+2025-06-10,Marketplace B,Sesame Oil,2025,221,5198,1
+2025-06-11,Marketplace B,Sesame Oil,1937,211,5106,1
+2025-06-12,Marketplace B,Sesame Oil,2125,232,5357,1
+2025-06-13,Marketplace B,Sesame Oil,2182,238,4743,1
+2025-06-14,Marketplace B,Sesame Oil,2174,237,4858,1
+2025-06-15,Marketplace B,Sesame Oil,1900,207,3164,1
+2025-06-16,Marketplace B,Sesame Oil,2284,249,5054,1
+2025-06-17,Marketplace B,Sesame Oil,2114,230,4598,1
+2025-06-18,Marketplace B,Sesame Oil,2158,235,4438,1
+2025-06-19,Marketplace B,Sesame Oil,1944,212,3333,1
+2025-06-20,Marketplace B,Sesame Oil,1978,216,4829,1
+2025-06-21,Marketplace B,Sesame Oil,2011,219,5021,1
+2025-06-22,Marketplace B,Sesame Oil,2084,227,4582,1
+2025-06-23,Marketplace B,Sesame Oil,2357,257,5767,1
+2025-06-24,Marketplace B,Sesame Oil,2110,230,4571,1
+2025-06-25,Marketplace B,Sesame Oil,2100,229,3740,1
+2025-06-26,Marketplace B,Sesame Oil,2257,246,5029,1
+2025-06-27,Marketplace B,Sesame Oil,2282,249,4880,1
+2025-06-28,Marketplace B,Sesame Oil,2198,240,4793,1
+2025-06-29,Marketplace B,Sesame Oil,2030,221,4501,1
+2025-04-01,Marketplace B,Pasta,2403,204,9768,1
+2025-04-02,Marketplace B,Pasta,2448,208,8405,1
+2025-04-03,Marketplace B,Pasta,2218,188,8678,1
+2025-04-04,Marketplace B,Pasta,1996,169,7882,1
+2025-04-05,Marketplace B,Pasta,2163,184,7672,1
+2025-04-06,Marketplace B,Pasta,2570,218,9600,1
+2025-04-07,Marketplace B,Pasta,2463,209,9314,1
+2025-04-08,Marketplace B,Pasta,2083,177,8502,1
+2025-04-09,Marketplace B,Pasta,2277,193,8103,1
+2025-04-10,Marketplace B,Pasta,2203,187,8290,1
+2025-04-11,Marketplace B,Pasta,2394,203,9313,1
+2025-04-12,Marketplace B,Pasta,2654,225,8886,1
+2025-04-13,Marketplace B,Pasta,2301,195,8342,1
+2025-04-14,Marketplace B,Pasta,2453,208,8868,1
+2025-04-15,Marketplace B,Pasta,2370,201,9176,1
+2025-04-16,Marketplace B,Pasta,2325,197,7849,1
+2025-04-17,Marketplace B,Pasta,2244,191,8499,1
+2025-04-18,Marketplace B,Pasta,2298,195,9019,1
+2025-04-19,Marketplace B,Pasta,2482,211,10772,1
+2025-04-20,Marketplace B,Pasta,2464,209,9431,1
+2025-04-21,Marketplace B,Pasta,2506,213,11018,1
+2025-04-22,Marketplace B,Pasta,2285,194,9098,1
+2025-04-23,Marketplace B,Pasta,2300,195,9371,1
+2025-04-24,Marketplace B,Pasta,2421,206,8577,1
+2025-04-25,Marketplace B,Pasta,2375,202,8528,1
+2025-04-26,Marketplace B,Pasta,2268,193,9056,1
+2025-04-27,Marketplace B,Pasta,2325,197,8317,1
+2025-04-28,Marketplace B,Pasta,2637,224,11660,1
+2025-04-29,Marketplace B,Pasta,2376,202,9217,1
+2025-04-30,Marketplace B,Pasta,2483,211,11967,1
+2025-05-01,Marketplace B,Pasta,2540,216,9141,1
+2025-05-02,Marketplace B,Pasta,2384,202,9657,1
+2025-05-03,Marketplace B,Pasta,2667,227,10703,1
+2025-05-04,Marketplace B,Pasta,2449,208,9507,1
+2025-05-05,Marketplace B,Pasta,2526,215,10022,1
+2025-05-06,Marketplace B,Pasta,2348,199,7090,1
+2025-05-07,Marketplace B,Pasta,2514,214,9665,1
+2025-05-08,Marketplace B,Pasta,2404,204,10133,1
+2025-05-09,Marketplace B,Pasta,2502,213,9480,1
+2025-05-10,Marketplace B,Pasta,5522,470,12456,1
+2025-05-11,Marketplace B,Pasta,5528,470,13756,1
+2025-05-12,Marketplace B,Pasta,5700,485,14566,1
+2025-05-13,Marketplace B,Pasta,2518,214,10440,1
+2025-05-14,Marketplace B,Pasta,2216,188,7891,1
+2025-05-15,Marketplace B,Pasta,2421,206,10245,1
+2025-05-16,Marketplace B,Pasta,2399,204,8460,1
+2025-05-17,Marketplace B,Pasta,4675,398,14594,1
+2025-05-18,Marketplace B,Pasta,3776,321,12599,1
+2025-05-19,Marketplace B,Pasta,3984,339,15400,1
+2025-05-20,Marketplace B,Pasta,2526,215,10241,1
+2025-05-21,Marketplace B,Pasta,2462,209,10514,1
+2025-05-22,Marketplace B,Pasta,2489,211,9165,1
+2025-05-23,Marketplace B,Pasta,2417,205,7412,1
+2025-05-24,Marketplace B,Pasta,2461,209,0,0
+2025-05-25,Marketplace B,Pasta,2479,211,0,0
+2025-05-26,Marketplace B,Pasta,2545,216,0,0
+2025-05-27,Marketplace B,Pasta,2226,189,0,0
+2025-05-28,Marketplace B,Pasta,2294,195,0,0
+2025-05-29,Marketplace B,Pasta,2575,219,0,0
+2025-05-30,Marketplace B,Pasta,2573,219,0,0
+2025-05-31,Marketplace B,Pasta,2273,193,0,0
+2025-06-01,Marketplace B,Pasta,2664,226,0,0
+2025-06-02,Marketplace B,Pasta,2493,212,9498,1
+2025-06-03,Marketplace B,Pasta,2545,216,9640,1
+2025-06-04,Marketplace B,Pasta,2379,202,7260,1
+2025-06-05,Marketplace B,Pasta,2287,194,7780,1
+2025-06-06,Marketplace B,Pasta,2414,205,10253,1
+2025-06-07,Marketplace B,Pasta,2400,204,9592,1
+2025-06-08,Marketplace B,Pasta,2247,191,7308,1
+2025-06-09,Marketplace B,Pasta,2423,206,9358,1
+2025-06-10,Marketplace B,Pasta,2414,205,8716,1
+2025-06-11,Marketplace B,Pasta,2167,184,8518,1
+2025-06-12,Marketplace B,Pasta,2288,194,8698,1
+2025-06-13,Marketplace B,Pasta,2387,203,8946,1
+2025-06-14,Marketplace B,Pasta,2291,195,7455,1
+2025-06-15,Marketplace B,Pasta,2504,213,9098,1
+2025-06-16,Marketplace B,Pasta,2578,219,8859,1
+2025-06-17,Marketplace B,Pasta,2252,191,8224,1
+2025-06-18,Marketplace B,Pasta,2437,207,9978,1
+2025-06-19,Marketplace B,Pasta,2463,209,9606,1
+2025-06-20,Marketplace B,Pasta,2531,215,10030,1
+2025-06-21,Marketplace B,Pasta,2180,185,8825,1
+2025-06-22,Marketplace B,Pasta,2257,192,7491,1
+2025-06-23,Marketplace B,Pasta,2456,209,8980,1
+2025-06-24,Marketplace B,Pasta,2569,218,10627,1
+2025-06-25,Marketplace B,Pasta,2447,208,10315,1
+2025-06-26,Marketplace B,Pasta,2278,193,6668,1
+2025-06-27,Marketplace B,Pasta,2471,210,8311,1
+2025-06-28,Marketplace B,Pasta,2296,195,8944,1
+2025-06-29,Marketplace B,Pasta,2190,186,10748,1
+2025-04-01,Marketplace B,Filter Coffee,1527,178,2391,1
+2025-04-02,Marketplace B,Filter Coffee,1329,154,2312,1
+2025-04-03,Marketplace B,Filter Coffee,1395,162,2172,1
+2025-04-04,Marketplace B,Filter Coffee,1408,164,2652,1
+2025-04-05,Marketplace B,Filter Coffee,1391,162,2557,1
+2025-04-06,Marketplace B,Filter Coffee,1402,163,2374,1
+2025-04-07,Marketplace B,Filter Coffee,1495,174,2499,1
+2025-04-08,Marketplace B,Filter Coffee,1561,182,2709,1
+2025-04-09,Marketplace B,Filter Coffee,1504,175,2478,1
+2025-04-10,Marketplace B,Filter Coffee,1473,171,2486,1
+2025-04-11,Marketplace B,Filter Coffee,1447,168,2631,1
+2025-04-12,Marketplace B,Filter Coffee,1392,162,2148,1
+2025-04-13,Marketplace B,Filter Coffee,1342,156,2134,1
+2025-04-14,Marketplace B,Filter Coffee,1345,156,2181,1
+2025-04-15,Marketplace B,Filter Coffee,1550,180,1989,1
+2025-04-16,Marketplace B,Filter Coffee,1558,181,2929,1
+2025-04-17,Marketplace B,Filter Coffee,1501,175,2408,1
+2025-04-18,Marketplace B,Filter Coffee,3524,410,4455,1
+2025-04-19,Marketplace B,Filter Coffee,3470,404,3061,1
+2025-04-20,Marketplace B,Filter Coffee,9029,1053,5200,1
+2025-04-21,Marketplace B,Filter Coffee,3595,419,3763,1
+2025-04-22,Marketplace B,Filter Coffee,3484,406,3876,1
+2025-04-23,Marketplace B,Filter Coffee,1332,155,2424,1
+2025-04-24,Marketplace B,Filter Coffee,1464,170,2626,1
+2025-04-25,Marketplace B,Filter Coffee,1369,159,2581,1
+2025-04-26,Marketplace B,Filter Coffee,1289,150,2154,1
+2025-04-27,Marketplace B,Filter Coffee,1417,165,2953,1
+2025-04-28,Marketplace B,Filter Coffee,1380,160,2484,1
+2025-04-29,Marketplace B,Filter Coffee,1523,177,2077,1
+2025-04-30,Marketplace B,Filter Coffee,1582,184,2407,1
+2025-05-01,Marketplace B,Filter Coffee,1508,175,2290,1
+2025-05-02,Marketplace B,Filter Coffee,1534,178,2512,1
+2025-05-03,Marketplace B,Filter Coffee,1629,190,2510,1
+2025-05-04,Marketplace B,Filter Coffee,1347,157,2290,1
+2025-05-05,Marketplace B,Filter Coffee,1351,157,2524,1
+2025-05-06,Marketplace B,Filter Coffee,1462,170,2046,1
+2025-05-07,Marketplace B,Filter Coffee,1427,166,2211,1
+2025-05-08,Marketplace B,Filter Coffee,1482,172,2903,1
+2025-05-09,Marketplace B,Filter Coffee,1561,182,3051,1
+2025-05-10,Marketplace B,Filter Coffee,1459,170,2879,1
+2025-05-11,Marketplace B,Filter Coffee,1307,152,2228,1
+2025-05-12,Marketplace B,Filter Coffee,1708,199,3201,1
+2025-05-13,Marketplace B,Filter Coffee,1369,159,2369,1
+2025-05-14,Marketplace B,Filter Coffee,1349,157,1860,1
+2025-05-15,Marketplace B,Filter Coffee,1558,181,2409,1
+2025-05-16,Marketplace B,Filter Coffee,1312,153,2333,1
+2025-05-17,Marketplace B,Filter Coffee,1358,158,2273,1
+2025-05-18,Marketplace B,Filter Coffee,1463,170,2199,1
+2025-05-19,Marketplace B,Filter Coffee,1390,162,2065,1
+2025-05-20,Marketplace B,Filter Coffee,1475,172,2547,1
+2025-05-21,Marketplace B,Filter Coffee,1560,181,2648,1
+2025-05-22,Marketplace B,Filter Coffee,1470,171,2295,1
+2025-05-23,Marketplace B,Filter Coffee,1427,166,2736,1
+2025-05-24,Marketplace B,Filter Coffee,1510,176,2375,1
+2025-05-25,Marketplace B,Filter Coffee,1489,173,2348,1
+2025-05-26,Marketplace B,Filter Coffee,1717,200,2852,1
+2025-05-27,Marketplace B,Filter Coffee,1377,160,2262,1
+2025-05-28,Marketplace B,Filter Coffee,1577,183,2575,1
+2025-05-29,Marketplace B,Filter Coffee,1438,167,1892,1
+2025-05-30,Marketplace B,Filter Coffee,1499,174,3093,1
+2025-05-31,Marketplace B,Filter Coffee,1284,149,2258,1
+2025-06-01,Marketplace B,Filter Coffee,1364,159,2344,1
+2025-06-02,Marketplace B,Filter Coffee,1351,157,2101,1
+2025-06-03,Marketplace B,Filter Coffee,1308,152,2136,1
+2025-06-04,Marketplace B,Filter Coffee,1403,163,2433,1
+2025-06-05,Marketplace B,Filter Coffee,1594,185,2467,1
+2025-06-06,Marketplace B,Filter Coffee,1311,152,2353,1
+2025-06-07,Marketplace B,Filter Coffee,1580,184,2795,1
+2025-06-08,Marketplace B,Filter Coffee,1443,168,2314,1
+2025-06-09,Marketplace B,Filter Coffee,1456,169,2231,1
+2025-06-10,Marketplace B,Filter Coffee,1330,155,2372,1
+2025-06-11,Marketplace B,Filter Coffee,1472,171,3016,1
+2025-06-12,Marketplace B,Filter Coffee,1582,184,2688,1
+2025-06-13,Marketplace B,Filter Coffee,1402,163,2560,1
+2025-06-14,Marketplace B,Filter Coffee,1461,170,2392,1
+2025-06-15,Marketplace B,Filter Coffee,1453,169,2211,1
+2025-06-16,Marketplace B,Filter Coffee,1417,165,2628,1
+2025-06-17,Marketplace B,Filter Coffee,1365,159,2195,1
+2025-06-18,Marketplace B,Filter Coffee,1558,181,3159,1
+2025-06-19,Marketplace B,Filter Coffee,1525,177,2364,1
+2025-06-20,Marketplace B,Filter Coffee,1393,162,1952,1
+2025-06-21,Marketplace B,Filter Coffee,1561,182,2669,1
+2025-06-22,Marketplace B,Filter Coffee,1377,160,2476,1
+2025-06-23,Marketplace B,Filter Coffee,1462,170,2632,1
+2025-06-24,Marketplace B,Filter Coffee,1312,153,2198,1
+2025-06-25,Marketplace B,Filter Coffee,1283,149,1863,1
+2025-06-26,Marketplace B,Filter Coffee,1409,164,2602,1
+2025-06-27,Marketplace B,Filter Coffee,1609,187,2394,1
+2025-06-28,Marketplace B,Filter Coffee,1467,171,2989,1
+2025-06-29,Marketplace B,Filter Coffee,1554,181,2430,1
+2025-04-01,Quick Commerce A,Rolled Oats,3275,227,14263,1
+2025-04-02,Quick Commerce A,Rolled Oats,3011,209,13104,1
+2025-04-03,Quick Commerce A,Rolled Oats,3015,209,13587,1
+2025-04-04,Quick Commerce A,Rolled Oats,2756,191,13569,1
+2025-04-05,Quick Commerce A,Rolled Oats,3102,215,12268,1
+2025-04-06,Quick Commerce A,Rolled Oats,2510,174,10306,1
+2025-04-07,Quick Commerce A,Rolled Oats,3128,217,15990,1
+2025-04-08,Quick Commerce A,Rolled Oats,3006,209,14151,1
+2025-04-09,Quick Commerce A,Rolled Oats,2775,192,14663,1
+2025-04-10,Quick Commerce A,Rolled Oats,3071,213,13102,1
+2025-04-11,Quick Commerce A,Rolled Oats,3063,213,11913,1
+2025-04-12,Quick Commerce A,Rolled Oats,3265,227,14075,1
+2025-04-13,Quick Commerce A,Rolled Oats,3225,224,13753,1
+2025-04-14,Quick Commerce A,Rolled Oats,2959,205,14461,1
+2025-04-15,Quick Commerce A,Rolled Oats,3009,209,12665,1
+2025-04-16,Quick Commerce A,Rolled Oats,2703,187,12504,1
+2025-04-17,Quick Commerce A,Rolled Oats,3072,213,15160,1
+2025-04-18,Quick Commerce A,Rolled Oats,2709,188,12598,1
+2025-04-19,Quick Commerce A,Rolled Oats,2824,196,12534,1
+2025-04-20,Quick Commerce A,Rolled Oats,2671,185,11883,1
+2025-04-21,Quick Commerce A,Rolled Oats,2827,196,13285,1
+2025-04-22,Quick Commerce A,Rolled Oats,3017,209,14795,1
+2025-04-23,Quick Commerce A,Rolled Oats,2774,192,11441,1
+2025-04-24,Quick Commerce A,Rolled Oats,2935,204,11611,1
+2025-04-25,Quick Commerce A,Rolled Oats,2704,188,14334,1
+2025-04-26,Quick Commerce A,Rolled Oats,3009,209,11714,1
+2025-04-27,Quick Commerce A,Rolled Oats,3088,214,13729,1
+2025-04-28,Quick Commerce A,Rolled Oats,2940,204,12291,1
+2025-04-29,Quick Commerce A,Rolled Oats,2916,202,15089,1
+2025-04-30,Quick Commerce A,Rolled Oats,2760,191,12971,1
+2025-05-01,Quick Commerce A,Rolled Oats,3046,211,15848,1
+2025-05-02,Quick Commerce A,Rolled Oats,3136,218,16258,1
+2025-05-03,Quick Commerce A,Rolled Oats,2886,200,12342,1
+2025-05-04,Quick Commerce A,Rolled Oats,2920,203,13678,1
+2025-05-05,Quick Commerce A,Rolled Oats,2840,197,10931,1
+2025-05-06,Quick Commerce A,Rolled Oats,2697,187,11730,1
+2025-05-07,Quick Commerce A,Rolled Oats,2904,201,14348,1
+2025-05-08,Quick Commerce A,Rolled Oats,2643,183,12691,1
+2025-05-09,Quick Commerce A,Rolled Oats,7774,540,23371,1
+2025-05-10,Quick Commerce A,Rolled Oats,8051,559,22987,1
+2025-05-11,Quick Commerce A,Rolled Oats,7672,533,21342,1
+2025-05-12,Quick Commerce A,Rolled Oats,2985,207,14649,1
+2025-05-13,Quick Commerce A,Rolled Oats,2904,201,13593,1
+2025-05-14,Quick Commerce A,Rolled Oats,2942,204,0,0
+2025-05-15,Quick Commerce A,Rolled Oats,2705,188,0,0
+2025-05-16,Quick Commerce A,Rolled Oats,2971,206,0,0
+2025-05-17,Quick Commerce A,Rolled Oats,2940,204,0,0
+2025-05-18,Quick Commerce A,Rolled Oats,3043,211,0,0
+2025-05-19,Quick Commerce A,Rolled Oats,3244,225,0,0
+2025-05-20,Quick Commerce A,Rolled Oats,2984,207,0,0
+2025-05-21,Quick Commerce A,Rolled Oats,3224,224,0,0
+2025-05-22,Quick Commerce A,Rolled Oats,3088,214,13948,1
+2025-05-23,Quick Commerce A,Rolled Oats,2817,195,13908,1
+2025-05-24,Quick Commerce A,Rolled Oats,3063,212,14836,1
+2025-05-25,Quick Commerce A,Rolled Oats,6682,464,22402,1
+2025-05-26,Quick Commerce A,Rolled Oats,6884,478,21846,1
+2025-05-27,Quick Commerce A,Rolled Oats,6889,479,20850,1
+2025-05-28,Quick Commerce A,Rolled Oats,3021,210,13090,1
+2025-05-29,Quick Commerce A,Rolled Oats,2928,203,12520,1
+2025-05-30,Quick Commerce A,Rolled Oats,3065,213,13754,1
+2025-05-31,Quick Commerce A,Rolled Oats,2912,202,10837,1
+2025-06-01,Quick Commerce A,Rolled Oats,2837,197,13343,1
+2025-06-02,Quick Commerce A,Rolled Oats,2961,205,13697,1
+2025-06-03,Quick Commerce A,Rolled Oats,2694,187,12232,1
+2025-06-04,Quick Commerce A,Rolled Oats,3066,213,12872,1
+2025-06-05,Quick Commerce A,Rolled Oats,3108,216,14244,1
+2025-06-06,Quick Commerce A,Rolled Oats,2936,204,14385,1
+2025-06-07,Quick Commerce A,Rolled Oats,3206,222,13165,1
+2025-06-08,Quick Commerce A,Rolled Oats,3116,216,12836,1
+2025-06-09,Quick Commerce A,Rolled Oats,3002,208,13326,1
+2025-06-10,Quick Commerce A,Rolled Oats,3070,213,14386,1
+2025-06-11,Quick Commerce A,Rolled Oats,3121,217,12648,1
+2025-06-12,Quick Commerce A,Rolled Oats,2882,200,14131,1
+2025-06-13,Quick Commerce A,Rolled Oats,3049,211,11201,1
+2025-06-14,Quick Commerce A,Rolled Oats,3083,214,16483,1
+2025-06-15,Quick Commerce A,Rolled Oats,3054,212,12026,1
+2025-06-16,Quick Commerce A,Rolled Oats,2890,200,11802,1
+2025-06-17,Quick Commerce A,Rolled Oats,3183,221,13684,1
+2025-06-18,Quick Commerce A,Rolled Oats,2583,179,10194,1
+2025-06-19,Quick Commerce A,Rolled Oats,2890,200,12934,1
+2025-06-20,Quick Commerce A,Rolled Oats,2957,205,12541,1
+2025-06-21,Quick Commerce A,Rolled Oats,3231,224,16990,1
+2025-06-22,Quick Commerce A,Rolled Oats,2685,186,12308,1
+2025-06-23,Quick Commerce A,Rolled Oats,2749,191,13709,1
+2025-06-24,Quick Commerce A,Rolled Oats,2744,190,12702,1
+2025-06-25,Quick Commerce A,Rolled Oats,2897,201,14823,1
+2025-06-26,Quick Commerce A,Rolled Oats,2800,194,13401,1
+2025-06-27,Quick Commerce A,Rolled Oats,2746,190,10834,1
+2025-06-28,Quick Commerce A,Rolled Oats,3092,215,13636,1
+2025-06-29,Quick Commerce A,Rolled Oats,3024,210,14417,1
+2025-04-01,Quick Commerce A,Peanut Butter,2161,151,9106,1
+2025-04-02,Quick Commerce A,Peanut Butter,2171,152,7788,1
+2025-04-03,Quick Commerce A,Peanut Butter,2407,169,9532,1
+2025-04-04,Quick Commerce A,Peanut Butter,2405,169,8985,1
+2025-04-05,Quick Commerce A,Peanut Butter,2060,144,7846,1
+2025-04-06,Quick Commerce A,Peanut Butter,2209,155,9925,1
+2025-04-07,Quick Commerce A,Peanut Butter,2537,178,8746,1
+2025-04-08,Quick Commerce A,Peanut Butter,2561,180,9105,1
+2025-04-09,Quick Commerce A,Peanut Butter,2510,176,8980,1
+2025-04-10,Quick Commerce A,Peanut Butter,2224,156,9855,1
+2025-04-11,Quick Commerce A,Peanut Butter,2413,169,10016,1
+2025-04-12,Quick Commerce A,Peanut Butter,2547,179,8473,1
+2025-04-13,Quick Commerce A,Peanut Butter,2381,167,8529,1
+2025-04-14,Quick Commerce A,Peanut Butter,2330,163,8919,1
+2025-04-15,Quick Commerce A,Peanut Butter,2296,161,8694,1
+2025-04-16,Quick Commerce A,Peanut Butter,2436,171,8953,1
+2025-04-17,Quick Commerce A,Peanut Butter,2523,177,10819,1
+2025-04-18,Quick Commerce A,Peanut Butter,2648,186,9449,1
+2025-04-19,Quick Commerce A,Peanut Butter,2376,167,9711,1
+2025-04-20,Quick Commerce A,Peanut Butter,2403,168,9433,1
+2025-04-21,Quick Commerce A,Peanut Butter,2172,152,8414,1
+2025-04-22,Quick Commerce A,Peanut Butter,2555,179,8198,1
+2025-04-23,Quick Commerce A,Peanut Butter,2297,161,8173,1
+2025-04-24,Quick Commerce A,Peanut Butter,2595,182,11552,1
+2025-04-25,Quick Commerce A,Peanut Butter,2282,160,9407,1
+2025-04-26,Quick Commerce A,Peanut Butter,2378,167,7955,1
+2025-04-27,Quick Commerce A,Peanut Butter,2485,174,10032,1
+2025-04-28,Quick Commerce A,Peanut Butter,2427,170,7916,1
+2025-04-29,Quick Commerce A,Peanut Butter,2052,144,8726,1
+2025-04-30,Quick Commerce A,Peanut Butter,2357,165,8620,1
+2025-05-01,Quick Commerce A,Peanut Butter,2415,169,11096,1
+2025-05-02,Quick Commerce A,Peanut Butter,2747,193,12208,1
+2025-05-03,Quick Commerce A,Peanut Butter,2591,182,11008,1
+2025-05-04,Quick Commerce A,Peanut Butter,2625,184,9179,1
+2025-05-05,Quick Commerce A,Peanut Butter,2497,175,9902,1
+2025-05-06,Quick Commerce A,Peanut Butter,2618,184,9299,1
+2025-05-07,Quick Commerce A,Peanut Butter,2415,169,9019,1
+2025-05-08,Quick Commerce A,Peanut Butter,2208,155,7985,1
+2025-05-09,Quick Commerce A,Peanut Butter,2297,161,8888,1
+2025-05-10,Quick Commerce A,Peanut Butter,2462,173,10291,1
+2025-05-11,Quick Commerce A,Peanut Butter,2314,162,9798,1
+2025-05-12,Quick Commerce A,Peanut Butter,2387,167,7394,1
+2025-05-13,Quick Commerce A,Peanut Butter,2371,166,8386,1
+2025-05-14,Quick Commerce A,Peanut Butter,2605,183,9022,1
+2025-05-15,Quick Commerce A,Peanut Butter,2012,141,8725,1
+2025-05-16,Quick Commerce A,Peanut Butter,2206,155,7786,1
+2025-05-17,Quick Commerce A,Peanut Butter,2416,169,10076,1
+2025-05-18,Quick Commerce A,Peanut Butter,2356,165,9415,1
+2025-05-19,Quick Commerce A,Peanut Butter,2691,189,11491,1
+2025-05-20,Quick Commerce A,Peanut Butter,2532,177,9674,1
+2025-05-21,Quick Commerce A,Peanut Butter,2428,170,9088,1
+2025-05-22,Quick Commerce A,Peanut Butter,2311,162,9890,1
+2025-05-23,Quick Commerce A,Peanut Butter,2416,169,10596,1
+2025-05-24,Quick Commerce A,Peanut Butter,2375,166,9260,1
+2025-05-25,Quick Commerce A,Peanut Butter,2176,152,8261,1
+2025-05-26,Quick Commerce A,Peanut Butter,2266,159,8506,1
+2025-05-27,Quick Commerce A,Peanut Butter,2477,174,9546,1
+2025-05-28,Quick Commerce A,Peanut Butter,2447,171,10591,1
+2025-05-29,Quick Commerce A,Peanut Butter,2406,169,8758,1
+2025-05-30,Quick Commerce A,Peanut Butter,2643,185,11760,1
+2025-05-31,Quick Commerce A,Peanut Butter,2261,158,7760,1
+2025-06-01,Quick Commerce A,Peanut Butter,2346,164,9427,1
+2025-06-02,Quick Commerce A,Peanut Butter,5825,409,13966,1
+2025-06-03,Quick Commerce A,Peanut Butter,10476,736,21417,1
+2025-06-04,Quick Commerce A,Peanut Butter,9348,657,24010,1
+2025-06-05,Quick Commerce A,Peanut Butter,4305,302,12435,1
+2025-06-06,Quick Commerce A,Peanut Butter,2351,165,10420,1
+2025-06-07,Quick Commerce A,Peanut Butter,2257,158,7736,1
+2025-06-08,Quick Commerce A,Peanut Butter,2409,169,9990,1
+2025-06-09,Quick Commerce A,Peanut Butter,2295,161,11285,1
+2025-06-10,Quick Commerce A,Peanut Butter,2533,178,10384,1
+2025-06-11,Quick Commerce A,Peanut Butter,2455,172,8156,1
+2025-06-12,Quick Commerce A,Peanut Butter,2366,166,8901,1
+2025-06-13,Quick Commerce A,Peanut Butter,2571,180,10344,1
+2025-06-14,Quick Commerce A,Peanut Butter,2605,183,9217,1
+2025-06-15,Quick Commerce A,Peanut Butter,2304,161,10608,1
+2025-06-16,Quick Commerce A,Peanut Butter,2164,152,9229,1
+2025-06-17,Quick Commerce A,Peanut Butter,2295,161,8413,1
+2025-06-18,Quick Commerce A,Peanut Butter,2413,169,10269,1
+2025-06-19,Quick Commerce A,Peanut Butter,2055,144,8406,1
+2025-06-20,Quick Commerce A,Peanut Butter,2089,146,6880,1
+2025-06-21,Quick Commerce A,Peanut Butter,2563,180,11882,1
+2025-06-22,Quick Commerce A,Peanut Butter,2392,168,10544,1
+2025-06-23,Quick Commerce A,Peanut Butter,2468,173,7836,1
+2025-06-24,Quick Commerce A,Peanut Butter,2401,168,10737,1
+2025-06-25,Quick Commerce A,Peanut Butter,2317,162,9129,1
+2025-06-26,Quick Commerce A,Peanut Butter,2440,171,10397,1
+2025-06-27,Quick Commerce A,Peanut Butter,2360,165,9267,1
+2025-06-28,Quick Commerce A,Peanut Butter,2545,178,8809,1
+2025-06-29,Quick Commerce A,Peanut Butter,2388,167,9537,1
+2025-04-01,Quick Commerce A,Green Tea,1772,176,4874,1
+2025-04-02,Quick Commerce A,Green Tea,1916,190,6196,1
+2025-04-03,Quick Commerce A,Green Tea,1698,168,5778,1
+2025-04-04,Quick Commerce A,Green Tea,1903,189,7666,1
+2025-04-05,Quick Commerce A,Green Tea,1814,180,6449,1
+2025-04-06,Quick Commerce A,Green Tea,1920,190,6795,1
+2025-04-07,Quick Commerce A,Green Tea,1846,183,6820,1
+2025-04-08,Quick Commerce A,Green Tea,1736,172,6543,1
+2025-04-09,Quick Commerce A,Green Tea,1843,183,6413,1
+2025-04-10,Quick Commerce A,Green Tea,1894,188,6727,1
+2025-04-11,Quick Commerce A,Green Tea,1874,186,6795,1
+2025-04-12,Quick Commerce A,Green Tea,4354,432,9816,1
+2025-04-13,Quick Commerce A,Green Tea,3905,388,10751,1
+2025-04-14,Quick Commerce A,Green Tea,4068,404,10393,1
+2025-04-15,Quick Commerce A,Green Tea,1956,194,7415,1
+2025-04-16,Quick Commerce A,Green Tea,2034,202,7790,1
+2025-04-17,Quick Commerce A,Green Tea,1804,179,5829,1
+2025-04-18,Quick Commerce A,Green Tea,1818,180,6116,1
+2025-04-19,Quick Commerce A,Green Tea,1837,182,6605,1
+2025-04-20,Quick Commerce A,Green Tea,1753,174,5897,1
+2025-04-21,Quick Commerce A,Green Tea,1726,171,5836,1
+2025-04-22,Quick Commerce A,Green Tea,1958,194,6646,1
+2025-04-23,Quick Commerce A,Green Tea,1921,190,6588,1
+2025-04-24,Quick Commerce A,Green Tea,1989,197,7523,1
+2025-04-25,Quick Commerce A,Green Tea,2018,200,5555,1
+2025-04-26,Quick Commerce A,Green Tea,1780,176,6598,1
+2025-04-27,Quick Commerce A,Green Tea,1837,182,5710,1
+2025-04-28,Quick Commerce A,Green Tea,1777,176,7210,1
+2025-04-29,Quick Commerce A,Green Tea,1836,182,6635,1
+2025-04-30,Quick Commerce A,Green Tea,2014,200,7685,1
+2025-05-01,Quick Commerce A,Green Tea,1710,170,6336,1
+2025-05-02,Quick Commerce A,Green Tea,2005,199,7103,1
+2025-05-03,Quick Commerce A,Green Tea,1780,176,5866,1
+2025-05-04,Quick Commerce A,Green Tea,1921,190,6772,1
+2025-05-05,Quick Commerce A,Green Tea,2091,207,8129,1
+2025-05-06,Quick Commerce A,Green Tea,1996,198,6593,1
+2025-05-07,Quick Commerce A,Green Tea,1711,170,5765,1
+2025-05-08,Quick Commerce A,Green Tea,1873,186,6258,1
+2025-05-09,Quick Commerce A,Green Tea,2004,199,7121,1
+2025-05-10,Quick Commerce A,Green Tea,1713,170,5817,1
+2025-05-11,Quick Commerce A,Green Tea,1710,170,6518,1
+2025-05-12,Quick Commerce A,Green Tea,1871,185,5776,1
+2025-05-13,Quick Commerce A,Green Tea,1711,170,5352,1
+2025-05-14,Quick Commerce A,Green Tea,1710,169,6389,1
+2025-05-15,Quick Commerce A,Green Tea,1842,183,7040,1
+2025-05-16,Quick Commerce A,Green Tea,1984,197,7348,1
+2025-05-17,Quick Commerce A,Green Tea,1889,187,7792,1
+2025-05-18,Quick Commerce A,Green Tea,1980,196,7649,1
+2025-05-19,Quick Commerce A,Green Tea,1896,188,6153,1
+2025-05-20,Quick Commerce A,Green Tea,1892,188,5910,1
+2025-05-21,Quick Commerce A,Green Tea,1951,193,6555,1
+2025-05-22,Quick Commerce A,Green Tea,1800,178,5990,1
+2025-05-23,Quick Commerce A,Green Tea,1836,182,6611,1
+2025-05-24,Quick Commerce A,Green Tea,1834,182,6125,1
+2025-05-25,Quick Commerce A,Green Tea,1819,180,6094,1
+2025-05-26,Quick Commerce A,Green Tea,1742,173,5939,1
+2025-05-27,Quick Commerce A,Green Tea,1819,180,6470,1
+2025-05-28,Quick Commerce A,Green Tea,1815,180,6737,1
+2025-05-29,Quick Commerce A,Green Tea,1970,195,7107,1
+2025-05-30,Quick Commerce A,Green Tea,1774,176,6947,1
+2025-05-31,Quick Commerce A,Green Tea,1946,193,7129,1
+2025-06-01,Quick Commerce A,Green Tea,1791,178,6495,1
+2025-06-02,Quick Commerce A,Green Tea,2055,204,8091,1
+2025-06-03,Quick Commerce A,Green Tea,1744,173,7476,1
+2025-06-04,Quick Commerce A,Green Tea,1513,150,5281,1
+2025-06-05,Quick Commerce A,Green Tea,1929,191,6166,1
+2025-06-06,Quick Commerce A,Green Tea,1907,189,5900,1
+2025-06-07,Quick Commerce A,Green Tea,4611,458,11533,1
+2025-06-08,Quick Commerce A,Green Tea,4904,487,9077,1
+2025-06-09,Quick Commerce A,Green Tea,4804,477,11011,1
+2025-06-10,Quick Commerce A,Green Tea,1800,178,7101,1
+2025-06-11,Quick Commerce A,Green Tea,1758,174,4932,1
+2025-06-12,Quick Commerce A,Green Tea,1874,186,6737,1
+2025-06-13,Quick Commerce A,Green Tea,1780,176,6734,1
+2025-06-14,Quick Commerce A,Green Tea,1796,178,0,0
+2025-06-15,Quick Commerce A,Green Tea,1799,178,0,0
+2025-06-16,Quick Commerce A,Green Tea,1969,195,0,0
+2025-06-17,Quick Commerce A,Green Tea,1981,196,0,0
+2025-06-18,Quick Commerce A,Green Tea,1871,185,0,0
+2025-06-19,Quick Commerce A,Green Tea,1970,195,0,0
+2025-06-20,Quick Commerce A,Green Tea,1782,177,0,0
+2025-06-21,Quick Commerce A,Green Tea,1846,183,0,0
+2025-06-22,Quick Commerce A,Green Tea,1943,193,0,0
+2025-06-23,Quick Commerce A,Green Tea,1786,177,7049,1
+2025-06-24,Quick Commerce A,Green Tea,2016,200,6365,1
+2025-06-25,Quick Commerce A,Green Tea,1841,182,6914,1
+2025-06-26,Quick Commerce A,Green Tea,1871,185,6618,1
+2025-06-27,Quick Commerce A,Green Tea,1951,193,6512,1
+2025-06-28,Quick Commerce A,Green Tea,1697,168,5797,1
+2025-06-29,Quick Commerce A,Green Tea,1907,189,7220,1
+2025-04-01,Quick Commerce A,Trail Mix,2974,280,4777,1
+2025-04-02,Quick Commerce A,Trail Mix,3145,296,6530,1
+2025-04-03,Quick Commerce A,Trail Mix,3188,300,6226,1
+2025-04-04,Quick Commerce A,Trail Mix,3078,290,5172,1
+2025-04-05,Quick Commerce A,Trail Mix,2753,259,5160,1
+2025-04-06,Quick Commerce A,Trail Mix,3058,288,6587,1
+2025-04-07,Quick Commerce A,Trail Mix,3233,304,6776,1
+2025-04-08,Quick Commerce A,Trail Mix,3070,289,5438,1
+2025-04-09,Quick Commerce A,Trail Mix,3241,305,7342,1
+2025-04-10,Quick Commerce A,Trail Mix,3145,296,6678,1
+2025-04-11,Quick Commerce A,Trail Mix,3233,304,6395,1
+2025-04-12,Quick Commerce A,Trail Mix,3291,310,7350,1
+2025-04-13,Quick Commerce A,Trail Mix,8953,843,12045,1
+2025-04-14,Quick Commerce A,Trail Mix,8205,773,10381,1
+2025-04-15,Quick Commerce A,Trail Mix,8534,804,9826,1
+2025-04-16,Quick Commerce A,Trail Mix,3107,292,6997,1
+2025-04-17,Quick Commerce A,Trail Mix,3268,308,7626,1
+2025-04-18,Quick Commerce A,Trail Mix,2927,275,6186,1
+2025-04-19,Quick Commerce A,Trail Mix,3290,310,5913,1
+2025-04-20,Quick Commerce A,Trail Mix,3322,313,6359,1
+2025-04-21,Quick Commerce A,Trail Mix,2939,276,7230,1
+2025-04-22,Quick Commerce A,Trail Mix,3275,308,6157,1
+2025-04-23,Quick Commerce A,Trail Mix,3215,302,6450,1
+2025-04-24,Quick Commerce A,Trail Mix,3313,312,6864,1
+2025-04-25,Quick Commerce A,Trail Mix,3211,302,6207,1
+2025-04-26,Quick Commerce A,Trail Mix,3114,293,6814,1
+2025-04-27,Quick Commerce A,Trail Mix,2952,278,6437,1
+2025-04-28,Quick Commerce A,Trail Mix,3124,294,6043,1
+2025-04-29,Quick Commerce A,Trail Mix,3210,302,6932,1
+2025-04-30,Quick Commerce A,Trail Mix,2938,276,6395,1
+2025-05-01,Quick Commerce A,Trail Mix,2991,281,7234,1
+2025-05-02,Quick Commerce A,Trail Mix,2716,255,6764,1
+2025-05-03,Quick Commerce A,Trail Mix,3107,292,5714,1
+2025-05-04,Quick Commerce A,Trail Mix,3234,304,6527,1
+2025-05-05,Quick Commerce A,Trail Mix,3296,310,7087,1
+2025-05-06,Quick Commerce A,Trail Mix,2791,263,6362,1
+2025-05-07,Quick Commerce A,Trail Mix,3158,297,5992,1
+2025-05-08,Quick Commerce A,Trail Mix,2910,274,4990,1
+2025-05-09,Quick Commerce A,Trail Mix,3374,318,7638,1
+2025-05-10,Quick Commerce A,Trail Mix,2926,275,5668,1
+2025-05-11,Quick Commerce A,Trail Mix,2861,269,5629,1
+2025-05-12,Quick Commerce A,Trail Mix,3320,312,6631,1
+2025-05-13,Quick Commerce A,Trail Mix,2963,279,5848,1
+2025-05-14,Quick Commerce A,Trail Mix,3093,291,7072,1
+2025-05-15,Quick Commerce A,Trail Mix,2807,264,4607,1
+2025-05-16,Quick Commerce A,Trail Mix,3496,329,7970,1
+2025-05-17,Quick Commerce A,Trail Mix,2852,268,6553,1
+2025-05-18,Quick Commerce A,Trail Mix,2952,278,6192,1
+2025-05-19,Quick Commerce A,Trail Mix,2938,276,6356,1
+2025-05-20,Quick Commerce A,Trail Mix,3112,293,5675,1
+2025-05-21,Quick Commerce A,Trail Mix,2866,270,6102,1
+2025-05-22,Quick Commerce A,Trail Mix,3077,290,6311,1
+2025-05-23,Quick Commerce A,Trail Mix,3193,300,5853,1
+2025-05-24,Quick Commerce A,Trail Mix,3546,334,7100,1
+2025-05-25,Quick Commerce A,Trail Mix,3479,327,7056,1
+2025-05-26,Quick Commerce A,Trail Mix,3017,284,6490,1
+2025-05-27,Quick Commerce A,Trail Mix,3180,299,6344,1
+2025-05-28,Quick Commerce A,Trail Mix,5432,511,8090,1
+2025-05-29,Quick Commerce A,Trail Mix,4934,465,8425,1
+2025-05-30,Quick Commerce A,Trail Mix,5224,492,7930,1
+2025-05-31,Quick Commerce A,Trail Mix,3082,290,6775,1
+2025-06-01,Quick Commerce A,Trail Mix,3034,285,6519,1
+2025-06-02,Quick Commerce A,Trail Mix,3097,291,6783,1
+2025-06-03,Quick Commerce A,Trail Mix,3298,310,7935,1
+2025-06-04,Quick Commerce A,Trail Mix,3245,305,7445,1
+2025-06-05,Quick Commerce A,Trail Mix,3179,299,6570,1
+2025-06-06,Quick Commerce A,Trail Mix,2985,281,5678,1
+2025-06-07,Quick Commerce A,Trail Mix,3091,291,6471,1
+2025-06-08,Quick Commerce A,Trail Mix,3308,311,9897,1
+2025-06-09,Quick Commerce A,Trail Mix,3218,303,6668,1
+2025-06-10,Quick Commerce A,Trail Mix,2833,267,6096,1
+2025-06-11,Quick Commerce A,Trail Mix,3200,301,6354,1
+2025-06-12,Quick Commerce A,Trail Mix,3093,291,7016,1
+2025-06-13,Quick Commerce A,Trail Mix,3039,286,6475,1
+2025-06-14,Quick Commerce A,Trail Mix,3280,309,7486,1
+2025-06-15,Quick Commerce A,Trail Mix,3105,292,6534,1
+2025-06-16,Quick Commerce A,Trail Mix,3013,283,5997,1
+2025-06-17,Quick Commerce A,Trail Mix,3166,298,7955,1
+2025-06-18,Quick Commerce A,Trail Mix,2975,280,6443,1
+2025-06-19,Quick Commerce A,Trail Mix,3136,295,6744,1
+2025-06-20,Quick Commerce A,Trail Mix,2894,272,6112,1
+2025-06-21,Quick Commerce A,Trail Mix,3261,307,6278,1
+2025-06-22,Quick Commerce A,Trail Mix,2850,268,5342,1
+2025-06-23,Quick Commerce A,Trail Mix,3148,296,6874,1
+2025-06-24,Quick Commerce A,Trail Mix,2896,272,5425,1
+2025-06-25,Quick Commerce A,Trail Mix,3279,309,6024,1
+2025-06-26,Quick Commerce A,Trail Mix,3213,302,5979,1
+2025-06-27,Quick Commerce A,Trail Mix,2990,281,6019,1
+2025-06-28,Quick Commerce A,Trail Mix,3144,296,4750,1
+2025-06-29,Quick Commerce A,Trail Mix,3257,306,6762,1
+2025-04-01,Quick Commerce A,Protein Bar,816,53,4520,1
+2025-04-02,Quick Commerce A,Protein Bar,1017,67,5509,1
+2025-04-03,Quick Commerce A,Protein Bar,914,60,5234,1
+2025-04-04,Quick Commerce A,Protein Bar,850,56,4443,1
+2025-04-05,Quick Commerce A,Protein Bar,947,62,4595,1
+2025-04-06,Quick Commerce A,Protein Bar,854,56,5039,1
+2025-04-07,Quick Commerce A,Protein Bar,983,65,5573,1
+2025-04-08,Quick Commerce A,Protein Bar,811,53,3926,1
+2025-04-09,Quick Commerce A,Protein Bar,845,55,4965,1
+2025-04-10,Quick Commerce A,Protein Bar,887,58,4455,1
+2025-04-11,Quick Commerce A,Protein Bar,928,61,4413,1
+2025-04-12,Quick Commerce A,Protein Bar,958,63,5103,1
+2025-04-13,Quick Commerce A,Protein Bar,867,57,4800,1
+2025-04-14,Quick Commerce A,Protein Bar,839,55,4434,1
+2025-04-15,Quick Commerce A,Protein Bar,848,56,4495,1
+2025-04-16,Quick Commerce A,Protein Bar,927,61,5533,1
+2025-04-17,Quick Commerce A,Protein Bar,954,63,5734,1
+2025-04-18,Quick Commerce A,Protein Bar,788,52,4354,1
+2025-04-19,Quick Commerce A,Protein Bar,917,60,4052,1
+2025-04-20,Quick Commerce A,Protein Bar,969,64,5038,1
+2025-04-21,Quick Commerce A,Protein Bar,907,59,3675,1
+2025-04-22,Quick Commerce A,Protein Bar,880,58,3949,1
+2025-04-23,Quick Commerce A,Protein Bar,936,61,4969,1
+2025-04-24,Quick Commerce A,Protein Bar,959,63,5520,1
+2025-04-25,Quick Commerce A,Protein Bar,913,60,5592,1
+2025-04-26,Quick Commerce A,Protein Bar,848,56,4790,1
+2025-04-27,Quick Commerce A,Protein Bar,945,62,5888,1
+2025-04-28,Quick Commerce A,Protein Bar,1041,68,6511,1
+2025-04-29,Quick Commerce A,Protein Bar,962,63,4753,1
+2025-04-30,Quick Commerce A,Protein Bar,949,62,4926,1
+2025-05-01,Quick Commerce A,Protein Bar,844,55,4684,1
+2025-05-02,Quick Commerce A,Protein Bar,875,57,4250,1
+2025-05-03,Quick Commerce A,Protein Bar,933,61,5112,1
+2025-05-04,Quick Commerce A,Protein Bar,927,61,4714,1
+2025-05-05,Quick Commerce A,Protein Bar,898,59,4420,1
+2025-05-06,Quick Commerce A,Protein Bar,788,52,4286,1
+2025-05-07,Quick Commerce A,Protein Bar,883,58,5463,1
+2025-05-08,Quick Commerce A,Protein Bar,940,62,4349,1
+2025-05-09,Quick Commerce A,Protein Bar,1061,70,5430,1
+2025-05-10,Quick Commerce A,Protein Bar,927,61,4916,1
+2025-05-11,Quick Commerce A,Protein Bar,916,60,5312,1
+2025-05-12,Quick Commerce A,Protein Bar,983,65,5299,1
+2025-05-13,Quick Commerce A,Protein Bar,895,59,4178,1
+2025-05-14,Quick Commerce A,Protein Bar,1841,121,7860,1
+2025-05-15,Quick Commerce A,Protein Bar,1918,126,7849,1
+2025-05-16,Quick Commerce A,Protein Bar,1922,127,7996,1
+2025-05-17,Quick Commerce A,Protein Bar,954,63,5666,1
+2025-05-18,Quick Commerce A,Protein Bar,960,63,5474,1
+2025-05-19,Quick Commerce A,Protein Bar,933,61,3955,1
+2025-05-20,Quick Commerce A,Protein Bar,886,58,4215,1
+2025-05-21,Quick Commerce A,Protein Bar,901,59,4784,1
+2025-05-22,Quick Commerce A,Protein Bar,944,62,5246,1
+2025-05-23,Quick Commerce A,Protein Bar,890,58,5068,1
+2025-05-24,Quick Commerce A,Protein Bar,866,57,5010,1
+2025-05-25,Quick Commerce A,Protein Bar,927,61,4623,1
+2025-05-26,Quick Commerce A,Protein Bar,767,50,4290,1
+2025-05-27,Quick Commerce A,Protein Bar,958,63,5091,1
+2025-05-28,Quick Commerce A,Protein Bar,916,60,5229,1
+2025-05-29,Quick Commerce A,Protein Bar,876,57,5615,1
+2025-05-30,Quick Commerce A,Protein Bar,879,58,4436,1
+2025-05-31,Quick Commerce A,Protein Bar,1769,117,7745,1
+2025-06-01,Quick Commerce A,Protein Bar,1918,126,7107,1
+2025-06-02,Quick Commerce A,Protein Bar,1749,115,7097,1
+2025-06-03,Quick Commerce A,Protein Bar,945,62,4806,1
+2025-06-04,Quick Commerce A,Protein Bar,918,60,5026,1
+2025-06-05,Quick Commerce A,Protein Bar,906,59,5181,1
+2025-06-06,Quick Commerce A,Protein Bar,943,62,4118,1
+2025-06-07,Quick Commerce A,Protein Bar,874,57,5607,1
+2025-06-08,Quick Commerce A,Protein Bar,1064,70,6589,1
+2025-06-09,Quick Commerce A,Protein Bar,939,62,6101,1
+2025-06-10,Quick Commerce A,Protein Bar,896,59,5209,1
+2025-06-11,Quick Commerce A,Protein Bar,825,54,4932,1
+2025-06-12,Quick Commerce A,Protein Bar,887,58,4669,1
+2025-06-13,Quick Commerce A,Protein Bar,870,57,5022,1
+2025-06-14,Quick Commerce A,Protein Bar,873,57,4476,1
+2025-06-15,Quick Commerce A,Protein Bar,889,58,5633,1
+2025-06-16,Quick Commerce A,Protein Bar,1013,67,5493,1
+2025-06-17,Quick Commerce A,Protein Bar,950,62,5720,1
+2025-06-18,Quick Commerce A,Protein Bar,970,64,5404,1
+2025-06-19,Quick Commerce A,Protein Bar,922,60,5650,1
+2025-06-20,Quick Commerce A,Protein Bar,849,56,4918,1
+2025-06-21,Quick Commerce A,Protein Bar,897,59,4280,1
+2025-06-22,Quick Commerce A,Protein Bar,862,57,3800,1
+2025-06-23,Quick Commerce A,Protein Bar,922,60,4805,1
+2025-06-24,Quick Commerce A,Protein Bar,928,61,4974,1
+2025-06-25,Quick Commerce A,Protein Bar,1014,67,4818,1
+2025-06-26,Quick Commerce A,Protein Bar,850,56,5031,1
+2025-06-27,Quick Commerce A,Protein Bar,969,64,5805,1
+2025-06-28,Quick Commerce A,Protein Bar,900,59,5249,1
+2025-06-29,Quick Commerce A,Protein Bar,935,61,5432,1
+2025-04-01,Quick Commerce A,Sesame Oil,1535,150,4898,1
+2025-04-02,Quick Commerce A,Sesame Oil,1736,170,5582,1
+2025-04-03,Quick Commerce A,Sesame Oil,1805,177,5170,1
+2025-04-04,Quick Commerce A,Sesame Oil,1531,150,3789,1
+2025-04-05,Quick Commerce A,Sesame Oil,1918,188,6329,1
+2025-04-06,Quick Commerce A,Sesame Oil,1617,158,5362,1
+2025-04-07,Quick Commerce A,Sesame Oil,1828,179,5033,1
+2025-04-08,Quick Commerce A,Sesame Oil,1684,165,4421,1
+2025-04-09,Quick Commerce A,Sesame Oil,1726,169,6173,1
+2025-04-10,Quick Commerce A,Sesame Oil,1644,161,5419,1
+2025-04-11,Quick Commerce A,Sesame Oil,1717,168,5287,1
+2025-04-12,Quick Commerce A,Sesame Oil,1710,167,5969,1
+2025-04-13,Quick Commerce A,Sesame Oil,1654,162,5316,1
+2025-04-14,Quick Commerce A,Sesame Oil,1826,179,5106,1
+2025-04-15,Quick Commerce A,Sesame Oil,1781,174,5743,1
+2025-04-16,Quick Commerce A,Sesame Oil,1749,171,6929,1
+2025-04-17,Quick Commerce A,Sesame Oil,1603,157,4759,1
+2025-04-18,Quick Commerce A,Sesame Oil,1777,174,6190,1
+2025-04-19,Quick Commerce A,Sesame Oil,1852,181,5860,1
+2025-04-20,Quick Commerce A,Sesame Oil,1828,179,6168,1
+2025-04-21,Quick Commerce A,Sesame Oil,1835,180,6135,1
+2025-04-22,Quick Commerce A,Sesame Oil,1770,173,6200,1
+2025-04-23,Quick Commerce A,Sesame Oil,1782,174,6405,1
+2025-04-24,Quick Commerce A,Sesame Oil,1623,159,5128,1
+2025-04-25,Quick Commerce A,Sesame Oil,1789,175,6638,1
+2025-04-26,Quick Commerce A,Sesame Oil,1686,165,5641,1
+2025-04-27,Quick Commerce A,Sesame Oil,1613,158,4574,1
+2025-04-28,Quick Commerce A,Sesame Oil,1752,172,7285,1
+2025-04-29,Quick Commerce A,Sesame Oil,1750,171,5820,1
+2025-04-30,Quick Commerce A,Sesame Oil,1773,174,5295,1
+2025-05-01,Quick Commerce A,Sesame Oil,1628,159,5623,1
+2025-05-02,Quick Commerce A,Sesame Oil,1744,171,5929,1
+2025-05-03,Quick Commerce A,Sesame Oil,1853,181,6989,1
+2025-05-04,Quick Commerce A,Sesame Oil,1785,175,6659,1
+2025-05-05,Quick Commerce A,Sesame Oil,1754,172,6035,1
+2025-05-06,Quick Commerce A,Sesame Oil,1759,172,5993,1
+2025-05-07,Quick Commerce A,Sesame Oil,1677,164,5901,1
+2025-05-08,Quick Commerce A,Sesame Oil,1783,175,6282,1
+2025-05-09,Quick Commerce A,Sesame Oil,1519,149,5332,1
+2025-05-10,Quick Commerce A,Sesame Oil,1608,157,5623,1
+2025-05-11,Quick Commerce A,Sesame Oil,1569,154,4739,1
+2025-05-12,Quick Commerce A,Sesame Oil,1480,145,5305,1
+2025-05-13,Quick Commerce A,Sesame Oil,1777,174,6430,1
+2025-05-14,Quick Commerce A,Sesame Oil,1675,164,5983,1
+2025-05-15,Quick Commerce A,Sesame Oil,1713,168,5198,1
+2025-05-16,Quick Commerce A,Sesame Oil,1714,168,5548,1
+2025-05-17,Quick Commerce A,Sesame Oil,3038,298,5801,1
+2025-05-18,Quick Commerce A,Sesame Oil,3272,321,6218,1
+2025-05-19,Quick Commerce A,Sesame Oil,3016,296,7857,1
+2025-05-20,Quick Commerce A,Sesame Oil,1744,171,5913,1
+2025-05-21,Quick Commerce A,Sesame Oil,1685,165,5404,1
+2025-05-22,Quick Commerce A,Sesame Oil,1611,158,5337,1
+2025-05-23,Quick Commerce A,Sesame Oil,1754,172,6077,1
+2025-05-24,Quick Commerce A,Sesame Oil,1882,184,5618,1
+2025-05-25,Quick Commerce A,Sesame Oil,1826,179,6309,1
+2025-05-26,Quick Commerce A,Sesame Oil,1873,183,6615,1
+2025-05-27,Quick Commerce A,Sesame Oil,1646,161,4981,1
+2025-05-28,Quick Commerce A,Sesame Oil,1882,184,6654,1
+2025-05-29,Quick Commerce A,Sesame Oil,1527,149,4686,1
+2025-05-30,Quick Commerce A,Sesame Oil,1744,171,5710,1
+2025-05-31,Quick Commerce A,Sesame Oil,1761,172,5718,1
+2025-06-01,Quick Commerce A,Sesame Oil,1782,175,5724,1
+2025-06-02,Quick Commerce A,Sesame Oil,1771,173,4449,1
+2025-06-03,Quick Commerce A,Sesame Oil,1695,166,6387,1
+2025-06-04,Quick Commerce A,Sesame Oil,1667,163,4662,1
+2025-06-05,Quick Commerce A,Sesame Oil,1753,172,5822,1
+2025-06-06,Quick Commerce A,Sesame Oil,1685,165,5345,1
+2025-06-07,Quick Commerce A,Sesame Oil,1543,151,4991,1
+2025-06-08,Quick Commerce A,Sesame Oil,3434,337,7438,1
+2025-06-09,Quick Commerce A,Sesame Oil,2968,291,7590,1
+2025-06-10,Quick Commerce A,Sesame Oil,3260,320,8089,1
+2025-06-11,Quick Commerce A,Sesame Oil,1721,168,5912,1
+2025-06-12,Quick Commerce A,Sesame Oil,1665,163,5985,1
+2025-06-13,Quick Commerce A,Sesame Oil,1707,167,5619,1
+2025-06-14,Quick Commerce A,Sesame Oil,1689,165,5176,1
+2025-06-15,Quick Commerce A,Sesame Oil,1657,162,5600,1
+2025-06-16,Quick Commerce A,Sesame Oil,1684,165,5646,1
+2025-06-17,Quick Commerce A,Sesame Oil,1639,160,5724,1
+2025-06-18,Quick Commerce A,Sesame Oil,1747,171,5229,1
+2025-06-19,Quick Commerce A,Sesame Oil,1731,169,5889,1
+2025-06-20,Quick Commerce A,Sesame Oil,1740,170,4492,1
+2025-06-21,Quick Commerce A,Sesame Oil,1564,153,5483,1
+2025-06-22,Quick Commerce A,Sesame Oil,1750,171,5602,1
+2025-06-23,Quick Commerce A,Sesame Oil,1886,185,6790,1
+2025-06-24,Quick Commerce A,Sesame Oil,1599,157,5289,1
+2025-06-25,Quick Commerce A,Sesame Oil,1729,169,6134,1
+2025-06-26,Quick Commerce A,Sesame Oil,1850,181,6784,1
+2025-06-27,Quick Commerce A,Sesame Oil,1710,167,4855,1
+2025-06-28,Quick Commerce A,Sesame Oil,1842,180,5135,1
+2025-06-29,Quick Commerce A,Sesame Oil,1680,164,5872,1
+2025-04-01,Quick Commerce A,Pasta,1979,167,10086,1
+2025-04-02,Quick Commerce A,Pasta,2130,180,10978,1
+2025-04-03,Quick Commerce A,Pasta,1915,162,7279,1
+2025-04-04,Quick Commerce A,Pasta,1884,159,10856,1
+2025-04-05,Quick Commerce A,Pasta,2000,169,9508,1
+2025-04-06,Quick Commerce A,Pasta,1949,165,9167,1
+2025-04-07,Quick Commerce A,Pasta,2121,180,10503,1
+2025-04-08,Quick Commerce A,Pasta,2106,178,10717,1
+2025-04-09,Quick Commerce A,Pasta,1923,163,9264,1
+2025-04-10,Quick Commerce A,Pasta,2133,181,9406,1
+2025-04-11,Quick Commerce A,Pasta,2146,182,9780,1
+2025-04-12,Quick Commerce A,Pasta,2026,171,10915,1
+2025-04-13,Quick Commerce A,Pasta,1957,166,9517,1
+2025-04-14,Quick Commerce A,Pasta,1883,159,8689,1
+2025-04-15,Quick Commerce A,Pasta,2093,177,9197,1
+2025-04-16,Quick Commerce A,Pasta,2219,188,9546,1
+2025-04-17,Quick Commerce A,Pasta,2191,185,9966,1
+2025-04-18,Quick Commerce A,Pasta,2106,178,10414,1
+2025-04-19,Quick Commerce A,Pasta,2402,203,11465,1
+2025-04-20,Quick Commerce A,Pasta,1910,162,7792,1
+2025-04-21,Quick Commerce A,Pasta,2156,183,9326,1
+2025-04-22,Quick Commerce A,Pasta,4619,392,12247,1
+2025-04-23,Quick Commerce A,Pasta,4942,419,15587,1
+2025-04-24,Quick Commerce A,Pasta,4629,392,16239,1
+2025-04-25,Quick Commerce A,Pasta,2019,171,10022,1
+2025-04-26,Quick Commerce A,Pasta,2146,182,11920,1
+2025-04-27,Quick Commerce A,Pasta,1895,160,8646,1
+2025-04-28,Quick Commerce A,Pasta,1988,168,11177,1
+2025-04-29,Quick Commerce A,Pasta,1925,163,8141,1
+2025-04-30,Quick Commerce A,Pasta,2090,177,10213,1
+2025-05-01,Quick Commerce A,Pasta,2116,179,9693,1
+2025-05-02,Quick Commerce A,Pasta,2138,181,10312,1
+2025-05-03,Quick Commerce A,Pasta,1863,158,9448,1
+2025-05-04,Quick Commerce A,Pasta,1877,159,8281,1
+2025-05-05,Quick Commerce A,Pasta,2089,177,7996,1
+2025-05-06,Quick Commerce A,Pasta,2078,176,8975,1
+2025-05-07,Quick Commerce A,Pasta,1938,164,8716,1
+2025-05-08,Quick Commerce A,Pasta,2078,176,9035,1
+2025-05-09,Quick Commerce A,Pasta,2091,177,11620,1
+2025-05-10,Quick Commerce A,Pasta,2000,169,9127,1
+2025-05-11,Quick Commerce A,Pasta,2419,205,10621,1
+2025-05-12,Quick Commerce A,Pasta,1953,165,9973,1
+2025-05-13,Quick Commerce A,Pasta,2191,185,10758,1
+2025-05-14,Quick Commerce A,Pasta,2064,175,9455,1
+2025-05-15,Quick Commerce A,Pasta,2070,175,9343,1
+2025-05-16,Quick Commerce A,Pasta,1944,164,9703,1
+2025-05-17,Quick Commerce A,Pasta,2008,170,9874,1
+2025-05-18,Quick Commerce A,Pasta,2024,171,10340,1
+2025-05-19,Quick Commerce A,Pasta,2000,169,10012,1
+2025-05-20,Quick Commerce A,Pasta,2122,180,8947,1
+2025-05-21,Quick Commerce A,Pasta,2148,182,11070,1
+2025-05-22,Quick Commerce A,Pasta,2074,176,8179,1
+2025-05-23,Quick Commerce A,Pasta,2144,182,8562,1
+2025-05-24,Quick Commerce A,Pasta,2029,172,7964,1
+2025-05-25,Quick Commerce A,Pasta,1964,166,8900,1
+2025-05-26,Quick Commerce A,Pasta,1970,167,11207,1
+2025-05-27,Quick Commerce A,Pasta,1946,165,9182,1
+2025-05-28,Quick Commerce A,Pasta,4674,396,15282,1
+2025-05-29,Quick Commerce A,Pasta,4702,399,14801,1
+2025-05-30,Quick Commerce A,Pasta,4914,417,17599,1
+2025-05-31,Quick Commerce A,Pasta,2010,170,7721,1
+2025-06-01,Quick Commerce A,Pasta,2191,186,10783,1
+2025-06-02,Quick Commerce A,Pasta,2159,183,10946,1
+2025-06-03,Quick Commerce A,Pasta,2043,173,11220,1
+2025-06-04,Quick Commerce A,Pasta,1909,162,9120,1
+2025-06-05,Quick Commerce A,Pasta,2061,174,9562,1
+2025-06-06,Quick Commerce A,Pasta,2084,176,9568,1
+2025-06-07,Quick Commerce A,Pasta,2143,181,8478,1
+2025-06-08,Quick Commerce A,Pasta,2150,182,9945,1
+2025-06-09,Quick Commerce A,Pasta,2122,180,10168,1
+2025-06-10,Quick Commerce A,Pasta,2116,179,10558,1
+2025-06-11,Quick Commerce A,Pasta,2153,182,11058,1
+2025-06-12,Quick Commerce A,Pasta,2281,193,9335,1
+2025-06-13,Quick Commerce A,Pasta,2074,176,8828,1
+2025-06-14,Quick Commerce A,Pasta,2015,171,9963,1
+2025-06-15,Quick Commerce A,Pasta,2286,194,9439,1
+2025-06-16,Quick Commerce A,Pasta,2145,182,12152,1
+2025-06-17,Quick Commerce A,Pasta,1958,166,7926,1
+2025-06-18,Quick Commerce A,Pasta,2065,175,9660,1
+2025-06-19,Quick Commerce A,Pasta,2001,169,8725,1
+2025-06-20,Quick Commerce A,Pasta,2232,189,11368,1
+2025-06-21,Quick Commerce A,Pasta,1955,165,8622,1
+2025-06-22,Quick Commerce A,Pasta,1990,168,9698,1
+2025-06-23,Quick Commerce A,Pasta,1934,164,8964,1
+2025-06-24,Quick Commerce A,Pasta,1864,158,8462,1
+2025-06-25,Quick Commerce A,Pasta,2161,183,10539,1
+2025-06-26,Quick Commerce A,Pasta,1778,150,9474,1
+2025-06-27,Quick Commerce A,Pasta,2131,180,10658,1
+2025-06-28,Quick Commerce A,Pasta,2009,170,9353,1
+2025-06-29,Quick Commerce A,Pasta,2200,186,9080,1
+2025-04-01,Quick Commerce A,Filter Coffee,1685,163,4428,1
+2025-04-02,Quick Commerce A,Filter Coffee,1862,181,5327,1
+2025-04-03,Quick Commerce A,Filter Coffee,1934,188,6799,1
+2025-04-04,Quick Commerce A,Filter Coffee,2026,197,5443,1
+2025-04-05,Quick Commerce A,Filter Coffee,1919,186,5332,1
+2025-04-06,Quick Commerce A,Filter Coffee,1714,166,5296,1
+2025-04-07,Quick Commerce A,Filter Coffee,1816,176,5329,1
+2025-04-08,Quick Commerce A,Filter Coffee,1773,172,4936,1
+2025-04-09,Quick Commerce A,Filter Coffee,1662,161,3929,1
+2025-04-10,Quick Commerce A,Filter Coffee,1582,153,4394,1
+2025-04-11,Quick Commerce A,Filter Coffee,1923,187,5328,1
+2025-04-12,Quick Commerce A,Filter Coffee,1766,171,5569,1
+2025-04-13,Quick Commerce A,Filter Coffee,1867,181,5710,1
+2025-04-14,Quick Commerce A,Filter Coffee,1852,180,4550,1
+2025-04-15,Quick Commerce A,Filter Coffee,1769,172,5366,1
+2025-04-16,Quick Commerce A,Filter Coffee,1783,173,5803,1
+2025-04-17,Quick Commerce A,Filter Coffee,1927,187,6291,1
+2025-04-18,Quick Commerce A,Filter Coffee,1944,189,5971,1
+2025-04-19,Quick Commerce A,Filter Coffee,1938,188,6863,1
+2025-04-20,Quick Commerce A,Filter Coffee,1826,177,4621,1
+2025-04-21,Quick Commerce A,Filter Coffee,1866,181,4632,1
+2025-04-22,Quick Commerce A,Filter Coffee,1784,173,6260,1
+2025-04-23,Quick Commerce A,Filter Coffee,1623,158,4806,1
+2025-04-24,Quick Commerce A,Filter Coffee,1921,187,6022,1
+2025-04-25,Quick Commerce A,Filter Coffee,1676,163,4811,1
+2025-04-26,Quick Commerce A,Filter Coffee,1756,170,5177,1
+2025-04-27,Quick Commerce A,Filter Coffee,1675,163,6225,1
+2025-04-28,Quick Commerce A,Filter Coffee,1837,178,6454,1
+2025-04-29,Quick Commerce A,Filter Coffee,1989,193,6784,1
+2025-04-30,Quick Commerce A,Filter Coffee,1952,190,5754,1
+2025-05-01,Quick Commerce A,Filter Coffee,1764,171,5331,1
+2025-05-02,Quick Commerce A,Filter Coffee,1943,189,4588,1
+2025-05-03,Quick Commerce A,Filter Coffee,1631,158,4211,1
+2025-05-04,Quick Commerce A,Filter Coffee,1782,173,5316,1
+2025-05-05,Quick Commerce A,Filter Coffee,1698,165,5171,1
+2025-05-06,Quick Commerce A,Filter Coffee,1758,171,5176,1
+2025-05-07,Quick Commerce A,Filter Coffee,1857,180,5820,1
+2025-05-08,Quick Commerce A,Filter Coffee,1627,158,5597,1
+2025-05-09,Quick Commerce A,Filter Coffee,1952,190,6086,1
+2025-05-10,Quick Commerce A,Filter Coffee,1923,187,5237,1
+2025-05-11,Quick Commerce A,Filter Coffee,1884,183,5889,1
+2025-05-12,Quick Commerce A,Filter Coffee,1810,176,5411,1
+2025-05-13,Quick Commerce A,Filter Coffee,1899,184,6221,1
+2025-05-14,Quick Commerce A,Filter Coffee,1929,187,5982,1
+2025-05-15,Quick Commerce A,Filter Coffee,1777,172,4959,1
+2025-05-16,Quick Commerce A,Filter Coffee,1620,157,4969,1
+2025-05-17,Quick Commerce A,Filter Coffee,1751,170,6184,1
+2025-05-18,Quick Commerce A,Filter Coffee,1801,175,0,0
+2025-05-19,Quick Commerce A,Filter Coffee,1595,155,0,0
+2025-05-20,Quick Commerce A,Filter Coffee,1860,181,0,0
+2025-05-21,Quick Commerce A,Filter Coffee,1761,171,0,0
+2025-05-22,Quick Commerce A,Filter Coffee,1762,171,0,0
+2025-05-23,Quick Commerce A,Filter Coffee,1936,188,0,0
+2025-05-24,Quick Commerce A,Filter Coffee,1732,168,0,0
+2025-05-25,Quick Commerce A,Filter Coffee,3345,325,7119,1
+2025-05-26,Quick Commerce A,Filter Coffee,3638,354,6277,1
+2025-05-27,Quick Commerce A,Filter Coffee,3362,327,7759,1
+2025-05-28,Quick Commerce A,Filter Coffee,1903,185,5467,1
+2025-05-29,Quick Commerce A,Filter Coffee,1729,168,6282,1
+2025-05-30,Quick Commerce A,Filter Coffee,1765,171,5768,1
+2025-05-31,Quick Commerce A,Filter Coffee,1888,183,5364,1
+2025-06-01,Quick Commerce A,Filter Coffee,1753,170,4886,1
+2025-06-02,Quick Commerce A,Filter Coffee,1705,165,4768,1
+2025-06-03,Quick Commerce A,Filter Coffee,1907,185,7239,1
+2025-06-04,Quick Commerce A,Filter Coffee,1623,158,5484,1
+2025-06-05,Quick Commerce A,Filter Coffee,1701,165,4975,1
+2025-06-06,Quick Commerce A,Filter Coffee,1878,182,4899,1
+2025-06-07,Quick Commerce A,Filter Coffee,1790,174,6100,1
+2025-06-08,Quick Commerce A,Filter Coffee,1896,184,5426,1
+2025-06-09,Quick Commerce A,Filter Coffee,1723,167,4459,1
+2025-06-10,Quick Commerce A,Filter Coffee,1847,179,5828,1
+2025-06-11,Quick Commerce A,Filter Coffee,1763,171,5398,1
+2025-06-12,Quick Commerce A,Filter Coffee,1964,191,6103,1
+2025-06-13,Quick Commerce A,Filter Coffee,1926,187,5937,1
+2025-06-14,Quick Commerce A,Filter Coffee,1960,190,5832,1
+2025-06-15,Quick Commerce A,Filter Coffee,1903,185,5827,1
+2025-06-16,Quick Commerce A,Filter Coffee,1840,179,5238,1
+2025-06-17,Quick Commerce A,Filter Coffee,1830,178,6145,1
+2025-06-18,Quick Commerce A,Filter Coffee,1767,172,4628,1
+2025-06-19,Quick Commerce A,Filter Coffee,1845,179,6107,1
+2025-06-20,Quick Commerce A,Filter Coffee,1729,168,5235,1
+2025-06-21,Quick Commerce A,Filter Coffee,1792,174,4675,1
+2025-06-22,Quick Commerce A,Filter Coffee,3716,361,8853,1
+2025-06-23,Quick Commerce A,Filter Coffee,4277,416,8633,1
+2025-06-24,Quick Commerce A,Filter Coffee,4173,406,9388,1
+2025-06-25,Quick Commerce A,Filter Coffee,1786,173,6681,1
+2025-06-26,Quick Commerce A,Filter Coffee,1764,171,5201,1
+2025-06-27,Quick Commerce A,Filter Coffee,1816,176,5210,1
+2025-06-28,Quick Commerce A,Filter Coffee,1716,167,4510,1
+2025-06-29,Quick Commerce A,Filter Coffee,1724,167,4415,1
